@@ -1,0 +1,21 @@
+revision,stock_id,what,last_report,stock_state,claims_or_use,uncertainty
+K01,OLD-BIG,Base of nominal 1000 side-mounted cabinet,previous width 965 x about 600 x 19,hold,Dishwasher upright candidate; alternative sink bottom would consume it,Last report says intact. Nominal 1000 less 38 gives 962. Measure the actual part before choosing either use.
+K01,OLD-SIDE,Other side from nominal 1000 cabinet,shorter than new plan x unknown x reportedly 19,hold,Unallocated,Reported too short. Height and usable depth unmeasured.
+K01,BASE-762,One separately reported reclaimed base,roughly 762 wide,hold,Possible joint A or trial C,Depth thickness and exact width unconfirmed. May be one of FOUND-PAIR. Do not count twice.
+K01,SHORT-1,Former base from cabinet that had 16 sides,old base reported about 765 wide; now shortened,cut-unmeasured,Sink attempt piece 1,Original sides discarded. Bottom thickness unknown. Final dimensions unknown.
+K01,SHORT-2,One side from nominal 1000 cabinet,shortened; originally reported 19 thick,cut-unmeasured,Sink attempt piece 2,Final dimensions unknown. Distinct from OLD-SIDE.
+K01,UPPER-LOT,Stock reserved for wall cabinets,12 reported at 1200 x 400,held-group,Upper units,Count and thickness after any other use unknown. 400 is 179 short of a full 579 side depth.
+K01,RAIL-LOT,Separate brace stock,100 wide plus possibly two 200 wide,held-group,Rails only,Lengths thickness and quantity to check. Excluded from side and bottom counts.
+K01,HOB-REM,Possible full-depth remnants from two hob sides,about 429 x 600 each if kerf was 4,unverified,Flatware or end drawer bottom,Theoretical only. Number remaining after flatware unknown.
+K01,CORNER-REM,Possible corner bottom remnant,about 123 x 600 if 1073 cut from 1200 with 4 kerf,unverified,Possible slot bottom if at least 112 x 600,Actual corner cut and offcut use unknown.
+K01,NEW-LOT,Original new white boards,7 at 1200 x 600 x 19 then 2 remaining before hob,historical,Earlier board allocation only,Do not infer any remaining now. Separate top strips.
+K01,FOUND-PAIR,Two panels found during work,2 at 762 wide x 19 thick; depth to verify,historical,One proposed for hob and one for sink,Later reports may overlap BASE-762. Do not add these to the current count.
+K01,FOUND-770,Reclaimed panel,770 wide x 19 thick,historical,Proposed slot right side,Slot reported cut. Source match unverified.
+K01,FOUND-950,Additional short-depth piece,950 x 500; thickness to verify,historical,Proposed slot left side,Slot reported cut. Source match unverified.
+K01,OLD-EST,Early estimate of loose old bottoms,about three near 750 or 760 wide x 600,historical,Count superseded,Could overlap later IDs. No additional stock inferred.
+K01,OLD-16,16 mm sidewalls from former cabinet,2 old sides,discarded,Removed,Excluded from 19 mm programme.
+K01,FEET,Black SOTECH feet with mounting plates,20 purchased at 110 nominal; 100 assembled minimum,held-group,Base units,Some stops damaged. Count serviceable assemblies and check plate fit.
+K01,BOARD-30,SwissporBOARD,30 thick x nominal 600 deep,purchased,Worktops,Exact lengths quantities and supports unknown.
+K01,SLAB-7,Porcelain,nominal 2600 x 1200 x 7,unverified,Worktop splash and fronts,Usable width count product code and pattern unconfirmed.
+K01,SINK-BRACE,Metal sink support,on hand,held-group,Sink,Dimensions and installation unverified.
+K01,LEDS,Aluminium LED channel,about 17–18 wide x 7 high,held-group,Underside of base in front of toe kick,Actual extrusion recess and lip unmeasured.

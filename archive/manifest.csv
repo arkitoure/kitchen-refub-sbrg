@@ -1,0 +1,22 @@
+id,series_revision,use_in_K01,scope,path,original_filename,bytes,sha256
+KR01,1,superseded,Mixed legacy geometry and early services,archive/general/KR01-Kitchen-reference.pdf,Kitchen-reference.pdf,53096,d682dfd10920426fdeb719e40e1c830525a96d8f3fb6bb4987f2b5e1e06c8772
+KR02,2,superseded,Mixed legacy geometry and early services,archive/general/KR02-Kitchen-reference.pdf,Kitchen-reference.pdf,59656,5e8a5ad88a9f6c2014a0a5de58cb7ba55126fa8678ce109bd47bd770dc43099f
+KR03,3,superseded,Mixed legacy geometry and early services,archive/general/KR03-Kitchen-reference.pdf,Kitchen-reference.pdf,64122,0f7b18d005028ab17ce8661d00a402b97cab27053e4e49ccc09708ed45733d84
+KR04,4,superseded,Mixed legacy geometry and early services,archive/general/KR04-Kitchen-reference.pdf,Kitchen-reference.pdf,64861,d656b181bc57205390326d1c4f78923996e58aed022ccc4c43dee3038a41af66
+KR05,5,superseded,Mixed legacy geometry and early services,archive/general/KR05-Kitchen-reference.pdf,Kitchen-reference.pdf,72677,b4d4f8c9408684549f7d447c8dddd90db40d51e4ec64810df9cb3336b62d8d4c
+KR06,6,superseded,Mixed legacy geometry and early services,archive/general/KR06-Kitchen-reference.pdf,Kitchen-reference.pdf,72706,7ed622676e2b9fe23c59ad255791d234c61460cbda47241d4b151307df7a7b8f
+RW01,1,superseded,Obsolete dishwasher position,archive/right-wall/RW01-Right-wall-cut-plan.pdf,Right-wall-cut-plan.pdf,42594,3a7d6576dceb3e5ce905073bf92717606f9311633349c8e6a1d4cc67726fb1f5
+RW02,2,superseded,Obsolete dishwasher position,archive/right-wall/RW02-Right-wall-cut-plan.pdf,Right-wall-cut-plan.pdf,61092,c4dda0fff64669d29522af7cbf82e3f7af6a9d2985e01fe68ad1b0e870283289
+RW03,3,layout-only,Bay positions only. Stock and assembly notes superseded,archive/right-wall/RW03-Right-wall-cabinet-plan.pdf,Right-wall-cabinet-plan-Rev03.pdf,73334,688cc6301c5879b11755e05097ac30e417b2788c9484915e32046edc4e0d3b1d
+AR01,1,superseded,See current appliance record. Drainer location superseded,archive/appliances/AR01-Kitchen-appliance-register.pdf,Kitchen-appliance-register.pdf,49479,8295fa3d7fd46b0352d524d08f84af18f4d40f9ccd2edcf6118a86f5c5f0ee90
+AR02,2,reference-only,See current appliance record. Drainer location superseded,archive/appliances/AR02-Kitchen-appliance-register.pdf,Kitchen-appliance-register.pdf,50167,deb49d7e39dcdeeb17467e5a7b3d8db517cdcefb784af189c2f6465fe597906c
+CP01,1,superseded,Earlier allocations. No live stock,archive/cut-studies/CP01-Kitchen-board-cuts.pdf,Kitchen-board-cuts.pdf,41746,67d55baa41140515cf6f6ca37150585a7f902d98eeab72a5ab26109613329929
+CP02,2,superseded,Earlier allocations. No live stock,archive/cut-studies/CP02-Kitchen-seven-boards.pdf,Kitchen-seven-boards.pdf,41078,b7cc10b07669cecf469c499fc9b174ab0fb06d4d8ebd2722bf2034d7ae2b6e49
+CP03,3,superseded,Earlier allocations. No live stock,archive/cut-studies/CP03-Base-cabinet-cuts.pdf,Base-cabinet-cuts.pdf,41800,9b5a6948e16c0c65c77260ed75c1d29d4d4ff77161415d5dadd682225128782f
+UP01,1,study,Upper concepts only,archive/uppers/UP01-Kitchen-upper-layout.pdf,Kitchen-upper-layout.pdf,44145,9d1f130cf58e1c2b6dfe3580d5c524131fce3d454e6372e5784908944657e916
+D01,1,study,Historical idea only,archive/studies/D01-Kitchen-section.png,Kitchen-section.png,137509,ad3c31396735b595c12561f2ceebf4dfa371cf7c60b765f9903e85f2fd79ac8b
+D02,1,study,Historical idea only,archive/studies/D02-Kitchen-depth.html,Kitchen-depth.html,14358,cca9e676e26851d6111de6bd2b377920ce27ebf67e5bd746c7bc8e912f36c5e4
+D03,1,study,Historical idea only,archive/studies/D03-Kitchen-corner.png,Kitchen-corner.png,178002,b75a743afc34ba33c1f0b191db28aa9d48c283dd34aa901452fb78ea56a4a7b3
+D04,1,study,Historical idea only,archive/studies/D04-LeMans-corner.png,LeMans-corner.png,253018,c97dda980da214c2d2d40712843e80edc6092f363f953e85124d9f9a995d9262
+D05,1,study,Historical idea only,archive/studies/D05-Kitchen-layout.png,Kitchen-layout.png,215680,a1f6e1f22766821d9dd6597ce4f607130daac15c07591a30867be2b8b425cec5
+D06,1,study,Historical idea only,archive/studies/D06-Dishwasher-clearance.png,Dishwasher-clearance.png,582648,4c4771dc23c738bbb9d56542a3420f9b56b36bbe3bca317c86d8aad323681d7f

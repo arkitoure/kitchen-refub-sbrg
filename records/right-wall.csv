@@ -1,0 +1,10 @@
+revision,id,element,start_mm,end_mm,width_mm,kind,field_status
+K01,R0,Corner return,0,661,661,allowance,611 assumed nose plus 50 clearance
+K01,R1,Board slot,661,811,150,external,main parts reported cut
+K01,R2,Dishwasher,811,1411,600,clear,final placement pending
+K01,R3,Divider,1411,1461,50,allowance,19 plus 31 unresolved
+K01,R4,Induction,1461,2261,800,external,main parts reported cut
+K01,R5,Flatware,2261,2661,400,external,main parts reported cut
+K01,R6,Wine cooler,2661,2961,300,clear,final placement pending
+K01,R7,Drawer cabinet,2961,3361,400,external,pending
+K01,R8,End fit,3361,3380,19,allowance,scribe to site

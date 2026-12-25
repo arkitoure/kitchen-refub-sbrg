@@ -1,0 +1,36 @@
+# Decision history and corrections · K01
+
+**25 December 2026.** This is the first consolidated project snapshot. It includes the owner’s updates after the latest PDF. Earlier records are preserved in the [version index](../archive/README.md). A drawing number dates a document within its own series. It cannot make an earlier site assumption true.
+
+## Which numbers to use
+
+| Topic | Earlier record | K01 standing | Why it changed |
+| --- | --- | --- | --- |
+| Wall length | Roughly 2,600 on each, early 2,700 illustration | 2,605 sink. 3,380 right, then separate 765 recess | Later tape measurements. 2,600 is also the nominal slab length. |
+| Feet | 110 nominal, broken stops around 110–112, 757 sides mentioned | 100 measured with plate, 767 body, 867 nominal support | Feet bottomed out for repeatability. Levelling only. 119 foot proposal rejected. |
+| Depth | 570 examples in KR02–04 and D01 | Worked 579 side, 600 base, 21 front projection | Rear well and equal face finishes change the reference plane. Actual bond and door test pending. |
+| Corner | 900 hardware example, 1,100 early zone, then 900 shifted by 211 in KR06 | Later 1,111 full box is conditional. **Actual cut unknown** | Door needs space beyond the perpendicular return. Cold-water controls and drain constrain the partition. |
+| Sink | 600 minimum and earlier 562 bottom | Planned 800 outside. Joint and source unresolved | Proportion and bowl room. A 762 bottom only works between two 19 sides for 800 outside. |
+| Dishwasher | Left of sink. D06 tested a 200 spacer, then RW01–02 placed machine at 711–1,311 | RW03 places opening at **811–1,411** | Avoid pantry door damage. The board slot moved to the corner side and 50 spacer to hob side. |
+| Induction | KR06 centre 1,661 | RW03 centre **1,861** | New appliance layout. Do not copy the old cutout marks. |
+| Drawers and cooler | Various 600, 550 and 450 units. UP01 shows an 800 flatware base | 400 flatware, 300 clear cooler, 400 drawers after hob | Preserves a pair of 400 storage units and separates the appliances. |
+| Slab joint | Earlier layout ended a cabinet at 2,611 | Current gross 2,611 seam falls within R5, 50 before its end | Same slab length, different supports. Separate support of both edges unresolved. |
+| Sink drainer | KR06 / AR02 place it over dishwasher | Invalid after dishwasher relocation | Recheck actual orientation, support, wall and clips. |
+| Fridge side | AR01 assumed porcelain plus 2 adhesive, 8 left | AR02 gives 17 total before finish. Timber side preferred as an option | Uneven right wall needs fitting room. Front weights and thickness unresolved. |
+| Slot side | RW03 paired full sides | Later proposal uses left depth 500 with 579 right | A 950 × 500 panel was found. Reported cut, final sizes pending. |
+| Spacer packing | Two 650 × 31 strips proposed | Source unconfirmed. No released packing lengths | Example offcut from 965 bottom only spans 600. Work deferred. |
+| LED channel | First suggestion was routing flat parts | Owner routes the LED groove assembled, back slots separately before assembly | Alignment across sides. Centre 40 is a trial only. |
+| Sink material | B assumed an 800-wide bottom | **Hold**. Two pieces shortened, no verified matching set | Checking height alone missed the wider bottom. See [the full discrepancy](joinery.md#sink-hold). |
+
+## What happened between drawings
+
+1. **Wall preparation.** The old backsplash came off. The first levelling material slumped. Grinding, primer and the switch to a thin repair product predated the cabinetry drawings. The extra outlet and spice recess were dropped. See [wall log](surfaces.md).
+2. **Depth and finish.** The porcelain-front idea made a conventional full-depth carcass and outer doors too deep. The owner ruled out simply pushing the counter forward and packing the rear. Shorter sides, a full-depth bottom and a backsplash well became the working example. A mitred fascia and the inside-corner seam solve different problems.
+3. **Storage and access.** Early layouts maximised repeated widths. The supplied 450 LeMans kit, accessible shutoffs, tap travel and pantry collision took priority. Matching upper front lines remains a goal. The fridge nook is outside the right-wall total. The entry tower is a separate phase.
+4. **Limited stock.** The seven new boards, three early reclaimed estimates and two later full new boards are successive inventory reports. They cannot be combined. Wide new stock went first to the corner and hob plans. Two 762 panels, one 770 and then a 950 × 500 were found. Some cuts were reported without their precise source. Upper boards and brace strips were separate reserves.
+5. **Right-wall order.** The dishwasher was temporarily operating under the window. Moving its final position near the corner eliminated one frequent door collision. RW03 put the heavy board slot before it. The owner reported corner and induction main cuts, then the slot, then flatware. The owner deferred spacer fabrication and requested the cross braces as a separate list.
+6. **Sink stop.** Switching the joint salvaged shorter sides on paper but used up two potential stock pieces without a complete cabinet. The owner then reported an intact large bottom, a remaining short side and a loose base about 762 wide. No confirmed new stock since that report. A proposed 19 top frame was the last unresolved idea before this handoff.
+
+## Updating K01
+
+Record the next revision as K02, with the date, owner observation or new drawing, old value, new value, effect on neighbouring assemblies and the remaining uncertainties. Update README and affected files together. Keep the archived files intact. If a physical part differs from a drawing, record both values and resolve the fit rather than adjusting the other parts silently.

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitchen depth • Mitred worktop and overlay doors</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#1b3338;font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1180px;padding:26px;margin:auto}h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,34px);line-height:1.2;letter-spacing:-.03em}p{margin-top:8px}h2{font-size:18px;margin:0 0 12px}.small,small{font-size:14px;color:#51676b}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}button{color:#145c58;border:1px solid #a6bcb9;background:white;border-radius:6px;padding:9px 14px;cursor:pointer;font:inherit;font-size:14px;white-space:nowrap}button:hover{background:#e5efee}
+article,.box{background:#fff;border:1px solid #d5e0df;border-radius:12px;padding:20px}section{display:grid;grid-template-columns: minmax(325px, .8fr) minmax(460px,1.45fr);gap:14px;margin:20px 0 14px}
+label,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;margin:7px 0}input{font:inherit;text-align:right;width:82px;padding:6px 5px;color:#173b41;border:1px solid #afc1bf;background:#f7faf9;border-radius:5px}input:invalid{background:#fff2df}input:focus{outline:2px solid teal}hr{border:none;border-top:1px solid #dde5e4;margin:16px 0}
+.result{display:flex;gap:8px;align-items:baseline;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e6eeed}.result b{white-space:nowrap;color:#006962;font-size:19px}.result:first-child b{font-size:26px}.result:last-child{border:0}.notes{font-size:14px;margin:14px 0 0}.warn{background:#fcf2de;padding:12px 14px;border-radius:6px;color:#80470b;margin:10px 0 0;font-size:14px}a{color:#02615f}.kicker{color:#006962;font-weight:700;font-size:12px;letter-spacing:.11em;text-transform:uppercase;margin-bottom:6px}svg{display:block;width:100%;margin:0 auto 6px}svg text{font:15px system-ui,sans-serif;fill:#1b3338}svg .hdr{font-weight:700;font-size:16px}.sub{color:#355960}.check{margin:8px 0}footer{margin-top:16px;font-size:14px}footer p{margin:6px 0}.disabled{opacity:.25}#invalid{color:#913606;font-weight:600}b{font-weight:650}
+@media(max-width:875px){section{grid-template-columns:1fr}main{padding:14px}article,.box{padding:15px}.top{flex-wrap:wrap}svg text{font-size:16px}}
+@media print{body{background:white}main{padding:0}section{grid-template-columns:34% 64%;margin:12px 0;gap:2%}article,.box{padding:10px}p,label,.small,.result,.notes,.warn,footer,small{font-size:12px}input{padding:3px;width:62px}button{display:none}h1{font-size:21px}h2{font-size:16px}article,.box,footer{break-inside:avoid}.warn{padding:6px}*{print-color-adjust:exact} @page{size:A4;margin:10mm}}
+</style>
+<main>
+<div class="top"><div><div class="kicker">Kitchen joinery &nbsp; / &nbsp; Side section &nbsp; / &nbsp; mm</div><h1>Align the door with the worktop</h1></div><button id="reset">Reset example</button></div>
+<p class="sub">Use the finished backsplash face as zero. Measure forward to the outermost point of the 45° front mitre. All dimensions below are in millimetres.</p>
+<noscript>Open in a browser with JavaScript enabled to use the calculator.</noscript>
+<section>
+<article><form id="inputs" onsubmit="return false">
+<h2>1 &nbsp; Measure the assembly</h2>
+<label>Finished depth to front edge<input type="number" id="D" value="600" min="350" max="1400" step="any" required></label>
+<label>Cabinet rear offset<input type="number" id="R" value="0" min="-100" max="200" step="any" required></label>
+<p class="small">Positive if the back of the box sits in front of zero. Use a negative value if it sits behind zero. Include any external back panel in the box depth.</p>
+<hr>
+<label>Door core<input id="C" type="number" value="19" min="6" max="35" step="any" required></label>
+<label>Porcelain thickness<input id="P" type="number" value="7" min="2" max="20" step="any" required></label>
+<label>Cured door adhesive<input id="A" type="number" value="2" min="0" max="10" step="any" required></label>
+<label>Gap behind closed door<input id="G" type="number" value="2" min="0" max="12" step="any" required></label>
+<label>Worktop projection past door<input id="O" type="number" value="0" min="0" max="40" step="any" required></label>
+<label>Cured adhesive behind fascia<input id="F" type="number" value="2" min="0" max="10" step="any" required></label>
+<p class="small">The example assumes the same porcelain thickness throughout. Replace the adhesive and gap estimates with measurements from a trial assembly.</p>
+<hr>
+<h2>2 &nbsp; Check a lengthwise split</h2>
+<label>Usable slab width<input id="W" type="number" value="1200" min="100" max="5000" step="any" required></label>
+<label>Material lost to one cut<input id="K" type="number" value="2" min="0" max="20" step="any" required></label>
+<label>Extra trimming per strip<input id="T" type="number" value="0" min="0" max="30" step="any" required></label>
+<p class="small">Use squared stock width. Include any loss at the long point of the mitre in the trimming allowance.</p>
+</form>
+<p id="invalid" role="alert"></p></article>
+<article id="outputs" aria-live="polite">
+<div class="kicker">Front detail &nbsp; / &nbsp; room to right</div>
+<svg id="fig" viewBox="0 0 612 405" role="img" aria-label="Side section through a worktop with a mitred porcelain edge and a separate porcelain-faced overlay door"><defs><pattern id="diag" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#eef2f0"/><path d="M0 8L8 0" stroke="#dce4df"/></pattern></defs><rect x="22" y="203" width="287.53846153846155" height="147" fill="url(#diag)" stroke="#2d535e" stroke-width="1"/><rect x="22" y="94.53846153846153" width="363.46153846153845" height="108.46153846153847" fill="#c7dee5" stroke="#2d535e" stroke-width="1"/><rect x="22" y="87.3076923076923" width="370.6923076923077" height="7.230769230769226" fill="#efc67d" stroke="#2d535e" stroke-width="1"/><rect x="385.46153846153845" y="94.53846153846153" width="7.230769230769226" height="108.46153846153847" fill="#efc67d" stroke="#2d535e" stroke-width="1"/><path d="M22 62H418L392.6923076923077 87.3076923076923H22Z" fill="#83c9bb" stroke="#2d535e"/><path d="M418 62L392.6923076923077 87.3076923076923V203H418Z" fill="#83c9bb" stroke="#2d535e"/><rect x="316.7692307692308" y="216" width="68.69230769230768" height="134" fill="#e1dace" stroke="#2d535e" stroke-width="1"/><rect x="392.6923076923077" y="216" width="25.30769230769232" height="134" fill="#83c9bb" stroke="#2d535e" stroke-width="1"/><rect x="385.46153846153845" y="216" width="7.230769230769226" height="134" fill="#efc67d" stroke="#2d535e" stroke-width="1"/><line x1="418" y1="34" x2="418" y2="389" stroke="#008875" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="309.53846153846155" y1="350" x2="309.53846153846155" y2="386" stroke="#33595f" stroke-width="1.3" stroke-dasharray=""/><line x1="309.53846153846155" y1="371" x2="418" y2="371" stroke="#33595f" stroke-width="1.3" stroke-dasharray=""/><line x1="418" y1="362" x2="418" y2="381" stroke="#33595f" stroke-width="1.3" stroke-dasharray=""/><text x="363.7692307692308" y="398" text-anchor="middle" class="hdr">30 mm setback</text><text x="22" y="25" text-anchor="start" class="hdr">Worktop  ·  7 mm</text><line x1="85" y1="33" x2="85" y2="65" stroke="#33595f" stroke-width="1.3" stroke-dasharray=""/><text x="430" y="25" text-anchor="start" class="hdr">45° mitre</text><line x1="448" y1="34" x2="405.3461538461538" y2="74.65384615384616" stroke="#33595f" stroke-width="1.3" stroke-dasharray=""/><text x="35" y="153.76923076923077" text-anchor="start" class="hdr">30 mm board</text><text x="35" y="275" text-anchor="start" class="hdr">Cabinet</text><text x="35" y="295" text-anchor="start" class="">side</text><line x1="414" y1="145.15384615384616" x2="443" y2="145.15384615384616" stroke="#33595f" stroke-width="1.3" stroke-dasharray=""/><text x="451" y="150.15384615384616" text-anchor="start" class="hdr">Fixed fascia</text><line x1="412" y1="209.5" x2="443" y2="209.5" stroke="#33595f" stroke-width="1.3" stroke-dasharray=""/><text x="451" y="214" text-anchor="start" class="">Opening gap</text><line x1="351.11538461538464" y1="266" x2="443" y2="266" stroke="#33595f" stroke-width="1.3" stroke-dasharray=""/><text x="451" y="271" text-anchor="start" class="">Door core 19</text><line x1="405.3461538461538" y1="306" x2="443" y2="306" stroke="#33595f" stroke-width="1.3" stroke-dasharray=""/><text x="451" y="311" text-anchor="start" class="">Facing 7</text><text x="450" y="373" text-anchor="start" class="hdr">Flush faces</text></svg>
+<div id="rows"><div class="result"><span>Box depth including back</span><b>570 mm</b></div><div class="result"><span>Box front from finished splash</span><b>570 mm</b></div><div class="result"><span>Finished door thickness</span><b>28 mm</b></div><div class="result"><span>Board front from finished splash</span><b>591 mm</b></div></div>
+<p class="small" id="math">Box depth = 600 − 30 setback − 0 rear adjustment.</p>
+<div id="split" class="warn"><b>Equal split gives two 599 mm strips.</b> Each is 1 mm short of a full 600 mm blank. Check rear joints and any extra material needed behind the backsplash.</div>
+<p class="notes">The diagram enlarges the front detail. The vertical reveal and top adhesive layer are schematic. The board position assumes a fascia bonded directly to its front edge. Allow separately for any edge reinforcement, banding or extra backing.</p>
+</article></section>
+<div class="box"><h2>Before cutting the full run</h2>
+<p class="check"><b>Set the front line first.</b> Use a straightedge over a test door, including its bumpers, to measure how far the finished face stands off the box. Test the swing beside another front and at the inside corner. Keep a working gap below the fixed fascia.</p>
+<p class="check"><b>Check the appliances.</b> The <a href="https://media3.bsh-group.com/Documents/specsheet/de-AT/V58NHQ4L0.pdf#page=5">NEFF V58NHQ4L0 drawing, pp. 5–6</a> shows a minimum 600 mm worktop depth. Verify the duct layout and cutout support. For the <a href="https://media3.bsh-group.com/Documents/9001594261_C.pdf">S257ZCX01E dishwasher, step 6</a>, check the entire furniture front against 3–10 kg and test plinth clearance.</p>
+<p class="check"><b>Verify support and hardware.</b> The <a href="https://www.swisspor.com/api-media/10100/download/Brochure%20BOARD%202022.pdf?v=1#page=30">swissporBOARD chart, pp. 30–31</a> marks 40 and 50 mm for kitchen worktops. Get a confirmed support detail before relying on 30 mm over open frames. Check the finished door weight, <a href="https://www.blum.com/at/de/produkte/scharniersysteme/clip-top-blumotion/uebersicht/">hinge geometry</a> and adhesive compatibility with the actual board finish.</p>
+</div>
+<footer>Planning example only. Confirm all dimensions, rear joints, support and hardware on site before making production cuts.</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id), val=x=>String(Math.round(x*100)/100), mm=x=>val(x)+' mm';
+const rect=(x,y,w,h,fill)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" stroke="#2d535e" stroke-width="1"/>';
+const txt=(x,y,s,b=false,m='start')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+m+'" class="'+(b?'hdr':'')+'">'+s+'</text>';
+const line=(x,y,a,b,color='#33595f',d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+color+'" stroke-width="1.3" stroke-dasharray="'+d+'"/>';
+function draw(c,p,a,g,o,f){
+let s=Math.min(4,318/(c+p+a+g+o),141/(p+32)), N=418, L=22, Y=62;
+let h=Y+s*p, b=h+2*s, z=b+30*s, J=z+13, Q=N-s*p, U=Q-s*f, V=N-o*s, W=V-s*p, X=W-s*a,B=X-s*c,H=B-s*g;
+let svg='<defs><pattern id="diag" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#eef2f0"/><path d="M0 8L8 0" stroke="#dce4df"/></pattern></defs>';
+svg+=rect(L,z,H-L,350-z,'url(#diag)')+rect(L,b,U-L,z-b,'#c7dee5')+rect(L,h,Q-L,b-h,'#efc67d');
+if(f)svg+=rect(U,b,Q-U,z-b,'#efc67d');
+svg+='<path d="M'+L+' '+Y+'H'+N+'L'+Q+' '+h+'H'+L+'Z" fill="#83c9bb" stroke="#2d535e"/><path d="M'+N+' '+Y+'L'+Q+' '+h+'V'+z+'H'+N+'Z" fill="#83c9bb" stroke="#2d535e"/>';
+svg+=rect(B,J,X-B,350-J,'#e1dace')+rect(W,J,V-W,350-J,'#83c9bb');
+if(a)svg+=rect(X,J,W-X,350-J,'#efc67d');
+svg+=line(N,34,N,389,'#008875','5 4')+line(H,350,H,386)+line(H,371,N,371)+line(N,362,N,381);
+svg+=txt((N+H)/2,398,mm((N-H)/s)+' setback',true,'middle');
+svg+=txt(22,25,'Worktop  ·  '+mm(p),true)+line(85,33,85,Y+3)+txt(430,25,'45° mitre',true)+line(448,34,(Q+N)/2,(h+Y)/2);
+svg+=txt(35,(b+z)/2+5,'30 mm board',true)+txt(35,275,'Cabinet',true)+txt(35,295,'side');
+svg+=line(N-4,(h+z)/2,443,(h+z)/2)+txt(451,(h+z)/2+5,'Fixed fascia',true);
+svg+=line(V-6,z+6.5,443,z+6.5)+txt(451,z+11,'Opening gap');
+svg+=line((X+B)/2,266,443,266)+txt(451,271,'Door core '+val(c));
+svg+=line((V+W)/2,306,443,306)+txt(451,311,'Facing '+val(p));
+svg+=txt(450,373,o===0?'Flush faces':mm(o)+' lip',true);
+$('fig').innerHTML=svg;
+}
+function update(){
+let form=$('inputs');if(!form.checkValidity()){$('invalid').textContent='Enter a valid number in each field.';$('outputs').style.visibility='hidden';return}
+$('invalid').textContent='';$('outputs').style.visibility='visible';
+let [D,R,C,P,A,G,O,F,W,K,T]=Array.from(form.querySelectorAll('input'),i=>+i.value);
+let thick=C+P+A, set=thick+G+O, box=D-set-R, strip=(W-K)/2-T;
+draw(C,P,A,G,O,F);
+$('rows').innerHTML=[['Box depth including back',box],['Box front from finished splash',D-set],['Finished door thickness',thick],['Board front from finished splash',D-P-F]].map(([n,x])=>'<div class="result"><span>'+n+'</span><b>'+mm(x)+'</b></div>').join('');
+$('math').textContent='Box depth = '+val(D)+' − '+val(set)+' setback '+(R<0?'+ ':'− ')+val(Math.abs(R))+' rear adjustment.';
+$('split').innerHTML='<b>Equal split gives two '+mm(strip)+' strips.</b> '+(strip<D?'Each is '+mm(D-strip)+' short of a full '+mm(D)+' blank.':'Each covers the target depth before any additional allowances.')+' Check rear joints and any extra material needed behind the backsplash.'+(D<600?' The entered depth is below NEFF’s 600 mm minimum.':'');
+}
+$('inputs').addEventListener('input',update);$('reset').onclick=()=>{$('inputs').reset();update()};update();
+</script></html>
