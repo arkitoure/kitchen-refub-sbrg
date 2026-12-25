@@ -1,4 +1,4 @@
-# Joinery and shop status · K02
+# Joinery and shop status · K03
 
 25 December 2026. **No open cut is released in this record.** The owner reported cutting the main panels for the corner, induction, board slot and flatware units. Cross braces are now the priority. See [the four pairs](rails.md). The final assembly state and individually measured cuts are unknown. See the [cut ledger](../records/cuts.csv) and [physical stock](../records/stock.csv).
 

@@ -1,4 +1,4 @@
-# Cabinet cross braces · K02
+# Cabinet cross braces · K03
 
 **25 December 2026 · Eight trial blanks · mm** · [Current status](../README.md) · [One row per brace](../records/rails.csv)
 

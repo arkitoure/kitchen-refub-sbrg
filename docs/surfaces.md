@@ -1,6 +1,17 @@
 # Walls, worktops and porcelain fronts
 
-**K02 · 25 December 2026** · [Revision trail](history.md) · [KR06 examples, pages 2 and 7](../archive/general/KR06-Kitchen-reference.pdf) All lengths are in millimetres. The wall repairs, provisional finish dimensions and confirmed purchases have different levels of certainty. None of the example sizes here authorizes a cut.
+**K03 · 25 December 2026** · [Revision trail](history.md) · [KR06 examples, pages 2 and 7](../archive/general/KR06-Kitchen-reference.pdf) All lengths are in millimetres. The wall repairs, provisional finish dimensions and confirmed purchases have different levels of certainty. None of the example sizes here authorizes a cut.
+
+## Worktop adhesive hold
+
+The owner identified the long-stored bag as **AKKIT 402**. Do not use it for the proposed **600 × 2,600 × 7** strip or any backsplash piece exceeding its size limit. No worktop bonding or cutting has been reported.
+
+| Product | Evidence | Project decision |
+| --- | --- | --- |
+| [AKKIT 402 technical sheet, pp. 1–2](https://media.hornbach.at/hb/technicaldatasheet/as.152455404.pdf#page=2) | C2 TE S1. Maximum **600 × 600**, or 0.36 m². About 4 hours of working time, 24 hours to walk or grout and 3 days to full load within its specified use. | Excluded. The strip is 1.56 m² with a 2,600 long edge. Check the bag date and condition before any other use. Shelf life is approximately 12 months in the original unopened packaging stored dry, cool, frost-free and off the floor. |
+| [AKKIT 405 technical sheet, pp. 1–2](https://media.hornbach.at/hb/technicaldatasheet/as.152455464.pdf#page=2) | C2 FT S1. The [Hornbach comparison, p. 2](https://media.hornbach.at/hb/datasheet/as.189160038.pdf#page=2) and product description list 1,200 × 2,600. The technical table lists 1,300 × 2,600. Both cover this strip by size. | Comparison only. No purchase or selection reported. Approximate times of 3 hours for walking or grouting and 12 hours for full load do not establish when the hob opening can be machined or the hob put into service. |
+
+The proposed sequence would leave **four hours** between bonding at 08:00 and cutting at noon. Eight hours would mean 16:00. Neither interval has been verified for cutting. Before bonding, establish a compatible countertop system for the actual porcelain and 30 SwissporBOARD, independent support at the appliance bays and cutout, and a documented fabrication and loading sequence. See [open support questions](#open-support-questions).
 
 ## Backsplash work log
 
@@ -13,7 +24,7 @@
 | Chase | An outlet extension behind the venting hob was abandoned. A spice recess was also dropped because of cooking splashes. A roughly 30 deep × 30 high chase exposed cavities in the brick. | The chase was filled with remaining 201, leaving about 1–2 to bring flush. It felt hard after roughly an hour. Final cure, bond and suitability under a slab remain unverified. |
 | Existing outlets | On the longer wall the old three-gang masonry opening is out of level. No plastic back box was present. Conductors were reported isolated. | Final electrical work, protection and box alignment remain open. No completed electrical check is recorded. |
 
-The intended sequence was one face of the L at a time, shorter face first, with a straightedge and a possible half-bag per face. Dividing a 20 kg bag into two 10 kg batches was an idea for convenience. The actual consumption depends on the fill depth across the unequal areas. The plastering discussion covered a devil float, a separate scratch coat, a fresh contact coat and waiting for dark patches. No such method was confirmed for the selected Knauf product. The previously discussed **170 ml/kg and about 30 minutes concerned 204**. No Knauf mixing ratio or slab adhesive was confirmed in this record.
+The intended sequence was one face of the L at a time, shorter face first, with a straightedge and a possible half-bag per face. Dividing a 20 kg bag into two 10 kg batches was an idea for convenience. The actual consumption depends on the fill depth across the unequal areas. The plastering discussion covered a devil float, a separate scratch coat, a fresh contact coat and waiting for dark patches. No such method was confirmed for the selected Knauf product. The previously discussed **170 ml/kg and about 30 minutes concerned 204**. The Knauf mixing ratio remains unconfirmed. The worktop adhesive check is recorded separately above.
 
 ## What was selected
 

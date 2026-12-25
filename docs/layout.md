@@ -1,4 +1,4 @@
-# Layout and site survey · K02
+# Layout and site survey · K03
 
 25 December 2026. All dimensions in mm. Values labelled **site** were reported from the room. **Plan** means an allocation. **Example** means the result changes when its inputs change. The different wall lengths for patching, base units and hanging units describe different limits.
 
@@ -18,7 +18,7 @@ The fridge recess beyond the 3,380 mark is **765** wide at one reading. Check fo
 
 ## Right wall · current layout, based on RW03
 
-[Coordinate ledger](../records/right-wall.csv) · [Front elevation](../drawings/right-wall-K02.svg) · [Historical drawing RW03](../archive/right-wall/RW03-Right-wall-cabinet-plan.pdf)
+[Coordinate ledger](../records/right-wall.csv) · [Front elevation](../drawings/right-wall-K03.svg) · [Historical drawing RW03](../archive/right-wall/RW03-Right-wall-cabinet-plan.pdf)
 
 | ID | Element | Start | End | Width | Meaning |
 | --- | --- | ---: | ---: | ---: | --- |

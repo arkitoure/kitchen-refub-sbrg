@@ -1,6 +1,6 @@
 # Appliances, openings and fittings
 
-**K02 · 25 December 2026** · [Revision trail](history.md) · [AR02 source](../archive/appliances/AR02-Kitchen-appliance-register.pdf) Dimensions are in **mm**, generally **width × depth × height**. The project appliance register (revision 2), supplied dimension drawings and later site notes are reconciled below. Manufacturer references and planning allowances serve different purposes. Check the exact model suffix, physical template, installation variant and as-built space before machining.
+**K03 · 25 December 2026** · [Revision trail](history.md) · [AR02 source](../archive/appliances/AR02-Kitchen-appliance-register.pdf) Dimensions are in **mm**, generally **width × depth × height**. The project appliance register (revision 2), supplied dimension drawings and later site notes are reconciled below. Manufacturer references and planning allowances serve different purposes. Check the exact model suffix, physical template, installation variant and as-built space before machining.
 
 | Equipment | Appliance or fixture | Planned space |
 |---|---|---|

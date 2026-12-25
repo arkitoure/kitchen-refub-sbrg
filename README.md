@@ -1,8 +1,10 @@
 # Kitchen refurbishment
 
-**K02 · 25 December 2026 · Current project record · All lengths in mm**
+**K03 · 25 December 2026 · Current project record · All lengths in mm**
 
 An L-shaped kitchen with porcelain-faced cabinetry, a timber prep counter at the window and a clear route between the sink, dishwasher and pantry. [Design intent](docs/design.md) explains what the room should feel like and why the appliances moved.
+
+> **Keep AKKIT 402 off the worktop.** Its maximum tile size is 600 × 600. The proposed strip is 600 × 2,600. No substitute, support detail or time for cutting a bonded slab is confirmed. [Adhesive hold](docs/surfaces.md#worktop-adhesive-hold)
 
 > **Prioritise the [eight trial top rails](docs/rails.md) and the 50 mm divider.** The owner deferred the sink and the last drawer cabinet beyond the wine cooler. No new cuts were reported. Preserve the intact long panel until the dishwasher divider has a confirmed source.
 
@@ -15,7 +17,7 @@ An L-shaped kitchen with porcelain-faced cabinetry, a timber prep counter at the
 | Sink | Deferred until after the gathering. Both shortened panels still have their full 600 depth. [Saved dimensions for sides on the base](docs/joinery.md#sink-hold). No verified set or material allocation. |
 | Outstanding | Rail stock, pivot jig, spacer fixing, runners, supports, appliance fit, services, remaining units, slabs and fronts. No installation or commissioning reported. |
 
-![K02 right-wall elevation with current bay widths and finish transition](drawings/right-wall-K02.svg)
+![K03 right-wall elevation with current bay widths and finish transition](drawings/right-wall-K03.svg)
 
 ## First check on return
 
@@ -35,6 +37,6 @@ An L-shaped kitchen with porcelain-faced cabinetry, a timber prep counter at the
 | Which earlier measurement changed? | [Decision history and supersession table](docs/history.md) · [Versioned source archive](archive/README.md) |
 | Starting another assistant session? | [Handoff rules](AGENTS.md) |
 
-**Version rule.** K02 is the project snapshot, including site updates after the PDFs. Document numbers such as RW03, KR06 and AR02 are local to their series. The [archive](archive/README.md) preserves conflicting alternatives for traceability. Its cut lists are retired. If a new site measurement conflicts with a target, record the discrepancy and resolve it before fabrication. Do not silently overwrite the original measurement.
+**Version rule.** K03 is the project snapshot, including site updates after the PDFs. Document numbers such as RW03, KR06 and AR02 are local to their series. The [archive](archive/README.md) preserves conflicting alternatives for traceability. Its cut lists are retired. If a new site measurement conflicts with a target, record the discrepancy and resolve it before fabrication. Do not silently overwrite the original measurement.
 
 Run `python3 tools/check.py` from the repository root to check recorded arithmetic, version links, archive integrity and stock references. These checks cannot confirm the actual panels, structural support, service clearances or appliance compatibility.

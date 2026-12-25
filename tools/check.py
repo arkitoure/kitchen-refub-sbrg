@@ -74,7 +74,10 @@ def check():
         require(all(cuts[k]["state"] == "cut-unmeasured" for k in ("S1", "S2")),
                 "Use a new revision to record measured sink sides")
 
-    if rev == "K02":
+    if rev == "K03":
+        require(stock["AKKIT-402"]["stock_state"] == "hold" and cuts["FINISH"]["state"] == "hold",
+                "Check worktop adhesive hold")
+    if rev in {"K02", "K03"}:
         rails = table("records/rails.csv", "id")
         require(stock["OLD-BIG"]["stock_state"] == "hold" and
                 cuts["SINK"]["state"] == cuts["END"]["state"] == "hold",

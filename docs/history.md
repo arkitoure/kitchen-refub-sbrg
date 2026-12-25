@@ -1,4 +1,8 @@
-# Decision history and corrections · K02
+# Decision history and corrections · K03
+
+## K03 · 25 December 2026 · Worktop adhesive identified
+
+[Prior K02 snapshot](https://github.com/arkitoure/kitchen-refub-sbrg/tree/090f0e88529639d449f04d876b11547b6c3f3031) left the adhesive unidentified. The owner read AKKIT 402 from the bag. Hornbach Austria specifies a 600 × 600 maximum, which excludes the proposed 600 × 2,600 strip. [Product sheets and timing](surfaces.md#worktop-adhesive-hold) explain why 405 is only a size match and why the proposed same-day hob cut is on hold. The layout, rail trials and sink deferral carry forward unchanged. No new cuts, bonding or appliance installation were reported.
 
 ## K02 · 25 December 2026 · Cabinet rails and deferred sink
 
@@ -45,6 +49,6 @@ This was the first consolidated project snapshot. It includes the owner’s upda
 5. **Right-wall order.** The dishwasher was temporarily operating under the window. Moving its final position near the corner eliminated one frequent door collision. RW03 put the heavy board slot before it. The owner reported corner and induction main cuts, then the slot, then flatware. The owner deferred spacer fabrication and requested the cross braces as a separate list.
 6. **Sink stop.** Switching the joint salvaged shorter sides on paper but used up two potential stock pieces without a complete cabinet. The owner then reported an intact large bottom, a remaining short side and a loose base about 762 wide. No confirmed new stock since that report. A proposed 19 top frame was the last unresolved idea before this handoff.
 
-## Updating K02
+## Updating K03
 
-Record the next revision as K03, with the date, owner observation or new drawing, old value, new value, effect on neighbouring assemblies and the remaining uncertainties. Update README and affected files together. Keep the archived files intact. If a physical part differs from a drawing, record both values and resolve the fit rather than adjusting the other parts silently.
+Record the next revision as K04, with the date, owner observation or new drawing, old value, new value, effect on neighbouring assemblies and the remaining uncertainties. Update README and affected files together. Keep the archived files intact. If a physical part differs from a drawing, record both values and resolve the fit rather than adjusting the other parts silently.
