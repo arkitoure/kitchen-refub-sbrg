@@ -1,6 +1,6 @@
 # Walls, worktops and porcelain fronts
 
-**K01 · 25 December 2026** · [Revision trail](history.md) · [KR06 examples, pages 2 and 7](../archive/general/KR06-Kitchen-reference.pdf) All lengths are in millimetres. The wall repairs, provisional finish dimensions and confirmed purchases have different levels of certainty. None of the example sizes here authorizes a cut.
+**K02 · 25 December 2026** · [Revision trail](history.md) · [KR06 examples, pages 2 and 7](../archive/general/KR06-Kitchen-reference.pdf) All lengths are in millimetres. The wall repairs, provisional finish dimensions and confirmed purchases have different levels of certainty. None of the example sizes here authorizes a cut.
 
 ## Backsplash work log
 
@@ -56,6 +56,6 @@ The sash figures assume the reported 80 above the raw sill on both windows and a
 
 - The [Swisspor application table, pp. 30–31](https://www.swisspor.com/api-media/10100/download/Brochure%20BOARD%202022.pdf?v=1#page=30) used in planning lists 40 and 50 for worktops. The purchase of 30 and a wedi thin-porcelain illustration for its own system do not establish the performance of this assembly over open cabinets. Compatibility of the [XPS core](https://media.hornbach.at/hb/technicaldatasheet/as.162750591.pdf#page=2), bonding system and hob temperature requirements is unresolved.
 - The 600 dishwasher and 300 cooler openings need independent support, including when the appliances are removed. A rear ledger and temporary props were discussed. No permanent support detail, capacity or clearance was established. At a nominal 867 there is only 2 above the dishwasher’s minimum opening. The final support design affects appliance fit.
-- Both edges of the inside corner and the timber transition, the blind end, cutout margins and the mitred edge need a verified load path. A metal sink brace is on hand. Front and rear cabinet rails, extra timber or metal framing, and the extractor route remain interdependent. The proposed 19 high sink recovery frame changes these clearances.
+- Both edges of the inside corner and the timber transition, the blind end, cutout margins and the mitred edge need a verified load path. A metal sink brace is on hand. Front and rear cabinet rails, extra timber or metal framing, and the extractor route remain interdependent. The earlier 19 high recovery frame is outside the current deferred sink plan.
 - The earlier 600-deep examples left 60 front and rear around a centred 480 sink opening, or 55 around a 490 hob opening. The hob S-elbow illustration used 53 front and 57 rear. With the example side front set 30 behind the finished nose these originally left 30, 25 and 23 respectively to the case front, or just 11, 6 and 4 beyond a 19 upright rail before tolerances. These are layout checks only. The installer templates, clips, duct, slab limits and actual supports govern. Older drawings showing a dishwasher under the sink drainer or a hob centre of 1,661 predate the relocated dishwasher.
 - No finished slab installation, adhesive or sealant cure schedule, appliance commissioning or approval to load the worktop has been recorded.

@@ -1,27 +1,27 @@
 # Kitchen refurbishment
 
-**K01 · 25 December 2026 · Current project record · All lengths in mm**
+**K02 · 25 December 2026 · Current project record · All lengths in mm**
 
 An L-shaped kitchen with porcelain-faced cabinetry, a timber prep counter at the window and a clear route between the sink, dishwasher and pantry. [Design intent](docs/design.md) explains what the room should feel like and why the appliances moved.
 
-> **Resume here. The sink cabinet is on hold.** Two reclaimed panels have already been shortened. Neither finished size has been verified. No complete matching set of sides and bottom has been established. Keep the remaining large base intact. The owner has rejected raising the feet to make up missing height.
+> **Prioritise the [eight trial top rails](docs/rails.md) and the 50 mm divider.** The owner deferred the sink and the last drawer cabinet beyond the wine cooler. No new cuts were reported. Preserve the intact long panel until the dishwasher divider has a confirmed source.
 
 ## Where work stopped
 
 | Area | Latest report |
 | --- | --- |
-| Corner, induction, cutting-board slot and flatware | Main panels reported cut. Dimensions in the [cut ledger](records/cuts.csv) are intended sizes unless recorded as measured. Assembly, rails and on-site fit remain unconfirmed. |
-| Sink | The 800-wide plan needs different bottom widths depending on the joint. The change to 748 sides assumed an 800-wide bottom that had never been secured. See [the reconciliation](docs/joinery.md#sink-hold). |
-| Right wall | The 150 slot precedes the dishwasher. The 50 spacer follows it. The clear opening is 811–1,411. The hob begins at 1,461. See [the dimensioned layout](docs/layout.md). |
-| Outstanding | Spacer, rail cuts, last drawer unit, remaining sink-wall storage, final services, supports, surfaces, fronts and upper/tall work. No completed slab installation recorded. |
+| Corner, induction, cutting-board slot and flatware | Main panels reported cut. One flatware side is shallower. Confirm the clear width at each rail and check the actual Blum runner before changing that side. [Rail schedule](records/rails.csv) |
+| Right wall | Slot 150, dishwasher 600 clear, divider 50, hob 800 and flatware 400. R7 under timber remains in the final layout. [Right wall](docs/layout.md) |
+| Sink | Deferred until after the gathering. Both shortened panels still have their full 600 depth. [Saved dimensions for sides on the base](docs/joinery.md#sink-hold). No verified set or material allocation. |
+| Outstanding | Rail stock, pivot jig, spacer fixing, runners, supports, appliance fit, services, remaining units, slabs and fronts. No installation or commissioning reported. |
 
-![K01 right-wall elevation with current bay widths and finish transition](drawings/right-wall-K01.svg)
+![K02 right-wall elevation with current bay widths and finish transition](drawings/right-wall-K02.svg)
 
 ## First check on return
 
-1. Put the **two shortened pieces**, the **remaining old side** and the **two reported bottoms** side by side. Record actual usable length, depth, thickness and condition against [their separate stock IDs](records/stock.csv). Check identities against earlier reports before counting anything twice.
-2. Check the actual corner box and both valve clearances. Reconcile one complete sink box on paper before allocating the large bottom, which was also earmarked for the dishwasher divider. A trial frame is only a proposal.
-3. Keep the feet at the measured 100 including the plate, adjusting only for floor variation. Verify the level across both runs. The 30 board, thin porcelain, cutouts, joints and appliance openings still need an independent support solution before loading.
+1. Confirm which corner was built using the bottom between the two sides. Clamp each cabinet square and compare the actual inside spans with the [rail plan](docs/rails.md). Keep rails separate from stock reserved for cabinet panels.
+2. Keep the 600 dishwasher bay clear. The 19 upright and 31 packing belong inside the separate 50. The large reclaimed bottom cannot serve the divider, the flatware side and the sink at once. Check [physical stock](records/stock.csv) first.
+3. Keep the feet at the measured 100 including the plate, adjusting only for floor variation. Verify independent support for the thin worktop across the machine, around the hob, at the exposed end and under both sides of the timber joint before loading.
 
 ## How to read this repository
 
@@ -35,6 +35,6 @@ An L-shaped kitchen with porcelain-faced cabinetry, a timber prep counter at the
 | Which earlier measurement changed? | [Decision history and supersession table](docs/history.md) · [Versioned source archive](archive/README.md) |
 | Starting another assistant session? | [Handoff rules](AGENTS.md) |
 
-**Version rule.** K01 is the project snapshot, including site updates after the PDFs. Document numbers such as RW03, KR06 and AR02 are local to their series. The [archive](archive/README.md) preserves conflicting alternatives for traceability. Its cut lists are retired. If a new site measurement conflicts with a target, record the discrepancy and resolve it before fabrication. Do not silently overwrite the original measurement.
+**Version rule.** K02 is the project snapshot, including site updates after the PDFs. Document numbers such as RW03, KR06 and AR02 are local to their series. The [archive](archive/README.md) preserves conflicting alternatives for traceability. Its cut lists are retired. If a new site measurement conflicts with a target, record the discrepancy and resolve it before fabrication. Do not silently overwrite the original measurement.
 
 Run `python3 tools/check.py` from the repository root to check recorded arithmetic, version links, archive integrity and stock references. These checks cannot confirm the actual panels, structural support, service clearances or appliance compatibility.

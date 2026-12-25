@@ -1,4 +1,4 @@
-# Design intent · K01
+# Design intent · K02
 
 **25 December 2026 · Owner’s brief, translated into design decisions.** This describes the desired result. The [layout](layout.md), [joinery status](joinery.md) and [appliance limits](appliances.md) govern what can actually fit.
 

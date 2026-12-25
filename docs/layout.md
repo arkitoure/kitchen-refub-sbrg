@@ -1,4 +1,4 @@
-# Layout and site survey · K01
+# Layout and site survey · K02
 
 25 December 2026. All dimensions in mm. Values labelled **site** were reported from the room. **Plan** means an allocation. **Example** means the result changes when its inputs change. The different wall lengths for patching, base units and hanging units describe different limits.
 
@@ -18,7 +18,7 @@ The fridge recess beyond the 3,380 mark is **765** wide at one reading. Check fo
 
 ## Right wall · current layout, based on RW03
 
-[Coordinate ledger](../records/right-wall.csv) · [Front elevation](../drawings/right-wall-K01.svg) · [Historical drawing RW03](../archive/right-wall/RW03-Right-wall-cabinet-plan.pdf)
+[Coordinate ledger](../records/right-wall.csv) · [Front elevation](../drawings/right-wall-K02.svg) · [Historical drawing RW03](../archive/right-wall/RW03-Right-wall-cabinet-plan.pdf)
 
 | ID | Element | Start | End | Width | Meaning |
 | --- | --- | ---: | ---: | ---: | --- |
@@ -27,9 +27,9 @@ The fridge recess beyond the 3,380 mark is **765** wide at one reading. Check fo
 | R2 | Dishwasher | 811 | 1,411 | 600 | Clear to floor. Left boundary is the right side of R1 |
 | R3 | Spacer including upright | 1,411 | 1,461 | 50 | Upright 1,411–1,430. Remaining 31 towards hob |
 | R4 | Induction cabinet | 1,461 | 2,261 | 800 | Outside. Centre 1,861. Clear between sides 762 |
-| R5 | Flatware | 2,261 | 2,661 | 400 | Outside. Window begins 139 into this unit |
+| R5 | Flatware | 2,261 | 2,661 | 400 | Outside target. One side shallow. Window begins 139 into the planned unit |
 | R6 | Wine cooler | 2,661 | 2,961 | 300 | Clear to floor and ventilated |
-| R7 | Drawers near window end | 2,961 | 3,361 | 400 | Outside. Keeps cooler away from fridge |
+| R7 | Drawers near window end | 2,961 | 3,361 | 400 | Deferred under timber. Keeps cooler away from fridge |
 | R8 | End allowance | 3,361 | 3,380 | 19 | Fit to site. Do not presume it is a spare panel |
 | | **Total** | **0** | **3,380** | **3,380** | Fridge beyond |
 

@@ -1,0 +1,9 @@
+revision,id,location,box_example_mm,inside_example_mm,strip_mm,thickness_mm,orientation,qty,stock_group,source_id,state,check
+K02,COR-F,LeMans front,1111,1073,120,19,flat,1,RAIL-LOT,UNKNOWN,trial,Match base between sides and check upper pivot jig. A 900 box instead gives 862.
+K02,COR-R,LeMans rear,1111,1073,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Same inside span as front. Check valve access and squareness.
+K02,SLOT-F,R1 front,150,112,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Check actual inside span and removable front.
+K02,SLOT-R,R1 rear,150,112,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Stay within both side depths. Check backing.
+K02,HOB-F,R4 front,800,762,70,19,on edge,1,RAIL-LOT,UNKNOWN,trial,70 down. Check housing and clips against template.
+K02,HOB-R,R4 rear,800,762,70,19,on edge,1,RAIL-LOT,UNKNOWN,trial,70 down. Leave loose pending duct and ventilation check.
+K02,FLAT-F,R5 front,400,362,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Confirm actual clear width and top drawer travel.
+K02,FLAT-R,R5 rear,400,362,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Check shallow side and Blum fixings. Allow for back groove.

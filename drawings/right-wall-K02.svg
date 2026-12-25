@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="650" viewBox="0 0 1460 650" role="img" aria-labelledby="title desc">
+<title id="title">K02 · Kitchen right wall</title><desc id="desc">The chopping-board slot is between the corner return and the dishwasher. The 50 mm spacer is between the dishwasher and the induction cabinet. The window begins at 2400 and the worktop changes to timber at 2611. All widths are in millimetres.</desc>
+<rect x="0.00" y="0" width="1460.00" height="650" fill="#ffffff" stroke="none"/>
+<rect x="0.00" y="0" width="1460.00" height="9" fill="#00695e" stroke="none"/>
+<text x="54.00" y="50" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00695e">K02    /    RIGHT WALL     •     25 DEC 2026</text>
+<text x="54.00" y="99" font-family="DejaVu Sans, sans-serif" font-size="38" font-weight="700" text-anchor="start" fill="#102e3b">From the inside corner to the fridge</text>
+<text x="1406.00" y="54" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" text-anchor="end" fill="#102e3b">3,380 mm</text>
+<text x="1406.00" y="93" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#5d777e">Layout only  /  check on site</text>
+<text x="54.00" y="148" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#5d777e">0   /   Sink wall</text>
+<path d="M1014.00 141 L1406.00 141" fill="none" stroke="#00695e" stroke-width="1.5"/>
+<path d="M1014.00 135 L1014.00 152" fill="none" stroke="#00695e" stroke-width="1.5"/>
+<path d="M1406.00 135 L1406.00 152" fill="none" stroke="#00695e" stroke-width="1.5"/>
+<rect x="1083.00" y="129" width="254.00" height="26" fill="#ffffff" stroke="none"/>
+<text x="1210.00" y="148" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#00695e">Window   2,400–3,380</text>
+<text x="798.40" y="148" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#183440">Hob centre   1,861</text>
+<path d="M798.40 155 L798.40 193" fill="none" stroke="#102e3b" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="628.40" y="169" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#a74719">50 spacer</text>
+<path d="M628.40 174 L628.40 217" fill="none" stroke="#a74719" stroke-width="1.5"/>
+<rect x="58.40" y="192" width="1040.00" height="24" fill="#c9d6db" stroke="none"/>
+<rect x="1098.40" y="192" width="307.60" height="24" fill="#e6bb88" stroke="none"/>
+<text x="73.00" y="210" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#102e3b">Porcelain   11–2,611</text>
+<text x="1252.20" y="210" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#183440">Timber   769 gross</text>
+<rect x="638.00" y="186" width="320.80" height="6" fill="#102e3b" stroke="none"/>
+<rect x="54.00" y="215" width="1352.00" height="4" fill="#102e3b" stroke="none"/>
+<rect x="54.00" y="219" width="1352.00" height="292" fill="#102e3b" stroke="none"/>
+<g id="R0" data-start="0" data-end="661">
+<rect x="55.00" y="219" width="262.80" height="251" fill="#d3dfe2" stroke="none"/>
+<path d="M298.40 219 L298.40 470" fill="none" stroke="#5d777e" stroke-width="1.5"/>
+<text x="178.20" y="320" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#102e3b">Corner return</text>
+<text x="178.20" y="350" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#102e3b">661</text>
+<text x="178.20" y="413" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#183440">611 + 50 corner clearance</text>
+</g>
+<g id="R1" data-start="661" data-end="811">
+<rect x="319.40" y="219" width="58.40" height="251" fill="#a9ded1" stroke="none"/>
+<text x="348.40" y="320" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#102e3b">Slot</text>
+<text x="348.40" y="350" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#102e3b">150</text>
+<path d="M335.40 232 L361.40 232" fill="none" stroke="#5d777e" stroke-width="3"/>
+</g>
+<g id="R2" data-start="811" data-end="1411">
+<rect x="379.40" y="219" width="238.40" height="251" fill="#e6eff2" stroke="none"/>
+<text x="498.40" y="320" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#102e3b">Dishwasher</text>
+<text x="498.40" y="350" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#102e3b">600 clear</text>
+<path d="M485.40 232 L511.40 232" fill="none" stroke="#5d777e" stroke-width="3"/>
+</g>
+<g id="R3" data-start="1411" data-end="1461">
+<rect x="619.40" y="219" width="18.40" height="251" fill="#f1b881" stroke="none"/>
+</g>
+<g id="R4" data-start="1461" data-end="2261">
+<rect x="639.40" y="219" width="318.40" height="251" fill="#f5f4ed" stroke="none"/>
+<path d="M638.40 286 L958.40 286" fill="none" stroke="#5d777e" stroke-width="1.5"/>
+<path d="M798.40 286 L798.40 470" fill="none" stroke="#5d777e" stroke-width="1.5"/>
+<text x="798.40" y="249" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#102e3b">Induction hob</text>
+<text x="798.40" y="274" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#102e3b">800</text>
+</g>
+<g id="R5" data-start="2261" data-end="2661">
+<rect x="959.40" y="219" width="158.40" height="251" fill="#f5f4ed" stroke="none"/>
+<path d="M958.40 278 L1118.40 278" fill="none" stroke="#5d777e" stroke-width="1.3"/>
+<path d="M958.40 375 L1118.40 375" fill="none" stroke="#5d777e" stroke-width="1.3"/>
+<text x="1038.40" y="320" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#102e3b">Flatware</text>
+<text x="1038.40" y="350" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#102e3b">400</text>
+<path d="M1025.40 232 L1051.40 232" fill="none" stroke="#5d777e" stroke-width="3"/>
+</g>
+<g id="R6" data-start="2661" data-end="2961">
+<rect x="1119.40" y="219" width="118.40" height="251" fill="#183b45" stroke="none"/>
+<path d="M1128.40 240 L1228.40 240" fill="none" stroke="#729499" stroke-width="1.5"/>
+<path d="M1128.40 251 L1228.40 251" fill="none" stroke="#729499" stroke-width="1.5"/>
+<path d="M1128.40 267 L1228.40 267" fill="none" stroke="#729499" stroke-width="1.5"/>
+<path d="M1128.40 407 L1228.40 407" fill="none" stroke="#729499" stroke-width="1.5"/>
+<path d="M1128.40 422 L1228.40 422" fill="none" stroke="#729499" stroke-width="1.5"/>
+<path d="M1128.40 441 L1228.40 441" fill="none" stroke="#729499" stroke-width="1.5"/>
+<path d="M1128.40 478 L1228.40 478" fill="none" stroke="#729499" stroke-width="1.5"/>
+<path d="M1128.40 484 L1228.40 484" fill="none" stroke="#729499" stroke-width="1.5"/>
+<path d="M1128.40 490 L1228.40 490" fill="none" stroke="#729499" stroke-width="1.5"/>
+<path d="M1128.40 496 L1228.40 496" fill="none" stroke="#729499" stroke-width="1.5"/>
+<path d="M1128.40 502 L1228.40 502" fill="none" stroke="#729499" stroke-width="1.5"/>
+<text x="1178.40" y="320" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#ffffff">Wine</text>
+<text x="1178.40" y="350" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#ffffff">300 clear</text>
+</g>
+<g id="R7" data-start="2961" data-end="3361">
+<rect x="1239.40" y="219" width="158.40" height="251" fill="#f5f4ed" stroke="none"/>
+<path d="M1238.40 278 L1398.40 278" fill="none" stroke="#5d777e" stroke-width="1.3"/>
+<path d="M1238.40 375 L1398.40 375" fill="none" stroke="#5d777e" stroke-width="1.3"/>
+<text x="1318.40" y="320" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#102e3b">Drawers later</text>
+<text x="1318.40" y="350" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#102e3b">400</text>
+<path d="M1305.40 232 L1331.40 232" fill="none" stroke="#5d777e" stroke-width="3"/>
+</g>
+<g id="R8" data-start="3361" data-end="3380">
+<rect x="1399.40" y="219" width="6.00" height="251" fill="#a7b8be" stroke="none"/>
+</g>
+<path d="M1098.40 182 L1098.40 288" fill="none" stroke="#a74719" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M54.00 511 L54.00 522" fill="none" stroke="#102e3b" stroke-width="1.5"/>
+<text x="54.00" y="544" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#102e3b">0</text>
+<path d="M318.40 511 L318.40 522" fill="none" stroke="#102e3b" stroke-width="1.5"/>
+<text x="318.40" y="544" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#102e3b">661</text>
+<path d="M378.40 511 L378.40 522" fill="none" stroke="#102e3b" stroke-width="1.5"/>
+<text x="378.40" y="544" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#102e3b">811</text>
+<path d="M618.40 511 L618.40 522" fill="none" stroke="#102e3b" stroke-width="1.5"/>
+<text x="616.40" y="544" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#102e3b">1,411</text>
+<path d="M638.40 511 L638.40 522" fill="none" stroke="#102e3b" stroke-width="1.5"/>
+<text x="640.40" y="544" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#102e3b">1,461</text>
+<path d="M958.40 511 L958.40 522" fill="none" stroke="#102e3b" stroke-width="1.5"/>
+<text x="958.40" y="544" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#102e3b">2,261</text>
+<path d="M1118.40 511 L1118.40 522" fill="none" stroke="#102e3b" stroke-width="1.5"/>
+<text x="1118.40" y="544" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#102e3b">2,661</text>
+<path d="M1238.40 511 L1238.40 522" fill="none" stroke="#102e3b" stroke-width="1.5"/>
+<text x="1238.40" y="544" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#102e3b">2,961</text>
+<path d="M1406.00 511 L1406.00 522" fill="none" stroke="#102e3b" stroke-width="1.5"/>
+<text x="1406.00" y="544" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#102e3b">3,380</text>
+<text x="1382.80" y="166" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="600" text-anchor="end" fill="#5d777e">19 end fit</text>
+<path d="M1386.80 161 L1402.00 161" fill="none" stroke="#5d777e" stroke-width="1.5"/>
+<path d="M1402.00 161 L1402.00 191" fill="none" stroke="#5d777e" stroke-width="1.5"/>
+<rect x="54.00" y="572" width="1352.00" height="54" fill="#ecf5f3" stroke="none"/>
+<text x="75.00" y="606" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#00695e">Cabinet widths include both sides. Appliance bays are clear openings. Fronts are illustrative.</text>
+</svg>

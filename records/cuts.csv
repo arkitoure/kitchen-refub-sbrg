@@ -1,14 +1,14 @@
 revision,id,part,qty,design_only_mm,state,source_id,verified_finished_mm,notes
-K01,COR,Corner main panels,3,2 sides 767 x 579 and bottom 1073 x 600 IF full 1111 A,reported-cut,UNKNOWN,,Confirm actual footprint and bottom. 900 box variant differs. Rails deferred.
-K01,HOB,Induction main panels,3,2 sides 767 x 579 and bottom 762 x 600 for A,reported-cut,UNKNOWN,,Reported done. Two new panels and one reclaimed base discussed. No confirmed material mapping.
-K01,SLOT,Board slot main panels,3,Left 767 x 500 and right 767 x 579 and bottom 112 x 600 for A,reported-cut,UNKNOWN,,Revised after RW03. Check actual depths and remaining offcuts.
-K01,FLAT,Flatware main panels,3,2 sides 748 x 579 and bottom 400 x 600 for B,reported-cut,UNKNOWN,,Latest discussion used B. Verify construction and actual dimensions.
-K01,S1,Sink attempt former bottom,1,748 x 579 target only,cut-unmeasured,SHORT-1,,Measure length depth thickness and edge condition. No new assignment.
-K01,S2,Sink attempt former side,1,748 x 579 target only,cut-unmeasured,SHORT-2,,Measure length depth thickness and edge condition. No new assignment.
-K01,SINK,Sink complete set,1,800 outside target,hold,UNKNOWN,,No matching kit confirmed. See joinery. S1 and S2 are the same attempt.
-K01,SPACER,Dishwasher divider and packing,1,50 total with 19 panel and 31 packing,hold,UNKNOWN,,Never assume OLD-BIG is free. No final spacer parts confirmed.
-K01,END,Drawer cabinet beyond cooler,1,400 outside target,pending,UNKNOWN,,Joint type not selected.
-K01,RAILS,All top rails and braces,unknown,See joinery trial sizes,pending,UNKNOWN,,List separately. No final cut report.
-K01,STORAGE,Sink wall balance,unknown,694 gross only in one scenario,pending,UNKNOWN,,Unassigned until corner and sink verified.
-K01,FRIDGE,Fridge base and tall housing,1,710 between 19 sides; 748 outside target,pending,UNKNOWN,,Separate from 3380. No confirmed base or installation.
-K01,FINISH,Upper boxes and moving fronts and worktop,unknown,No final cut sizes,hold,UNKNOWN,,Illustrations only. Site check and support unresolved.
+K02,COR,Corner main panels,3,2 sides 767 x 579 and bottom 1073 x 600 IF full 1111 A,reported-cut,UNKNOWN,,Confirm actual footprint and bottom. 900 box variant differs. Rails deferred.
+K02,HOB,Induction main panels,3,2 sides 767 x 579 and bottom 762 x 600 for A,reported-cut,UNKNOWN,,Reported done. Two new panels and one reclaimed base discussed. No confirmed material mapping.
+K02,SLOT,Board slot main panels,3,Left 767 x 500 and right 767 x 579 and bottom 112 x 600 for A,reported-cut,UNKNOWN,,Revised after RW03. Check actual depths and remaining offcuts.
+K02,FLAT,Flatware main panels,3,400 outside target. One shallow side. Actual depth unknown.,reported-cut,UNKNOWN,,Check actual clear width and Blum fixing pattern. Replacement unconfirmed.
+K02,S1,Sink attempt former bottom,1,748 x 579 target only,cut-unmeasured,SHORT-1,,600 depth confirmed. No depth rip. Verify height and thickness.
+K02,S2,Sink attempt former side,1,748 x 579 target only,cut-unmeasured,SHORT-2,,600 depth confirmed. No depth rip. Verify height and thickness.
+K02,SINK,Sink complete set,1,800 outside target,hold,UNKNOWN,,Deferred. Prefer B. 800 bottom with sides on top. Alternative 762 outside only. No stock assigned.
+K02,SPACER,Dishwasher divider and packing,1,50 total with 19 panel and 31 packing,hold,UNKNOWN,,Active. Protect OLD-BIG until checked. 19 upright and 31 balance within 50. No cut confirmed.
+K02,END,Drawer cabinet beyond cooler,1,400 outside target,hold,UNKNOWN,,Deferred under timber beyond cooler.
+K02,RAILS,Corner slot hob and flatware cross braces,8,See records/rails.csv,pending,UNKNOWN,,Eight trial blanks only. RAIL-LOT sizes unverified. No cuts confirmed.
+K02,STORAGE,Sink wall balance,unknown,694 gross only in one scenario,pending,UNKNOWN,,Unassigned until corner and sink verified.
+K02,FRIDGE,Fridge base and tall housing,1,710 between 19 sides; 748 outside target,pending,UNKNOWN,,Separate from 3380. No confirmed base or installation.
+K02,FINISH,Upper boxes and moving fronts and worktop,unknown,No final cut sizes,hold,UNKNOWN,,Illustrations only. Site check and support unresolved.

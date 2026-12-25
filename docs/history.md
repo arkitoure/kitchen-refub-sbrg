@@ -1,8 +1,22 @@
-# Decision history and corrections · K01
+# Decision history and corrections · K02
 
-**25 December 2026.** This is the first consolidated project snapshot. It includes the owner’s updates after the latest PDF. Earlier records are preserved in the [version index](../archive/README.md). A drawing number dates a document within its own series. It cannot make an earlier site assumption true.
+## K02 · 25 December 2026 · Cabinet rails and deferred sink
 
-## Which numbers to use
+The owner deferred the sink and the R7 drawer cabinet under timber. The four active pairs of top rails and the separate R3 spacer now take priority. Staging changed. The 3,380 wall and bay widths remain as planned. No additional fabrication was reported.
+
+| K01 | K02 observation or decision | Effect |
+| --- | --- | --- |
+| Shortened panels had no recorded remaining depth | Owner confirmed both still 600 deep | Retain them. Height, thickness and condition still need checking. |
+| Sink method C discussed | Sides on the base preferred when work resumes | [Method B saved dimensions](joinery.md#sink-hold) include both 800 and 762 outside widths. No stock committed. |
+| OLD-BIG considered for the divider or sink | Owner also considered using it as a new flatware side | Protect this one board for R3 pending measurement. Either other use requires a replacement divider source first. |
+| R5 full-depth sides in trial plan | Owner reported a shallower side by the wine cooler. Blum system planned | Actual depth, runner model and length unknown. Verify fixing and seam support before any replacement. |
+| Rails held for later | Four pairs prioritised | [Eight trial blanks](rails.md). No cuts inferred from the request. |
+
+## K01 · 25 December 2026 · [Original snapshot](https://github.com/arkitoure/kitchen-refub-sbrg/tree/34d15d2d3af638c3c85fdc85c1b0c7a98a4c1954)
+
+This was the first consolidated project snapshot. It includes the owner’s updates after the latest PDF. Earlier records are preserved in the [version index](../archive/README.md). A drawing number dates a document within its own series. It cannot make an earlier site assumption true.
+
+### K01 comparison
 
 | Topic | Earlier record | K01 standing | Why it changed |
 | --- | --- | --- | --- |
@@ -22,7 +36,7 @@
 | LED channel | First suggestion was routing flat parts | Owner routes the LED groove assembled, back slots separately before assembly | Alignment across sides. Centre 40 is a trial only. |
 | Sink material | B assumed an 800-wide bottom | **Hold**. Two pieces shortened, no verified matching set | Checking height alone missed the wider bottom. See [the full discrepancy](joinery.md#sink-hold). |
 
-## What happened between drawings
+### What happened between drawings
 
 1. **Wall preparation.** The old backsplash came off. The first levelling material slumped. Grinding, primer and the switch to a thin repair product predated the cabinetry drawings. The extra outlet and spice recess were dropped. See [wall log](surfaces.md).
 2. **Depth and finish.** The porcelain-front idea made a conventional full-depth carcass and outer doors too deep. The owner ruled out simply pushing the counter forward and packing the rear. Shorter sides, a full-depth bottom and a backsplash well became the working example. A mitred fascia and the inside-corner seam solve different problems.
@@ -31,6 +45,6 @@
 5. **Right-wall order.** The dishwasher was temporarily operating under the window. Moving its final position near the corner eliminated one frequent door collision. RW03 put the heavy board slot before it. The owner reported corner and induction main cuts, then the slot, then flatware. The owner deferred spacer fabrication and requested the cross braces as a separate list.
 6. **Sink stop.** Switching the joint salvaged shorter sides on paper but used up two potential stock pieces without a complete cabinet. The owner then reported an intact large bottom, a remaining short side and a loose base about 762 wide. No confirmed new stock since that report. A proposed 19 top frame was the last unresolved idea before this handoff.
 
-## Updating K01
+## Updating K02
 
-Record the next revision as K02, with the date, owner observation or new drawing, old value, new value, effect on neighbouring assemblies and the remaining uncertainties. Update README and affected files together. Keep the archived files intact. If a physical part differs from a drawing, record both values and resolve the fit rather than adjusting the other parts silently.
+Record the next revision as K03, with the date, owner observation or new drawing, old value, new value, effect on neighbouring assemblies and the remaining uncertainties. Update README and affected files together. Keep the archived files intact. If a physical part differs from a drawing, record both values and resolve the fit rather than adjusting the other parts silently.

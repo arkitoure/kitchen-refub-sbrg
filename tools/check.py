@@ -74,6 +74,34 @@ def check():
         require(all(cuts[k]["state"] == "cut-unmeasured" for k in ("S1", "S2")),
                 "Use a new revision to record measured sink sides")
 
+    if rev == "K02":
+        rails = table("records/rails.csv", "id")
+        require(stock["OLD-BIG"]["stock_state"] == "hold" and
+                cuts["SINK"]["state"] == cuts["END"]["state"] == "hold",
+                "Revisit the long board and deferred units in a new revision")
+        require(all("600 deep" in stock[k]["last_report"] for k in ("SHORT-1", "SHORT-2")),
+                "Keep the last reported panel depths")
+        require(len(rails) == int(cuts["RAILS"]["qty"]) == 8, "Missing a trial brace")
+        for code, width in [("COR", 1111), ("SLOT", int(run["R1"]["width_mm"])),
+                            ("HOB", int(run["R4"]["width_mm"])), ("FLAT", int(run["R5"]["width_mm"]))]:
+            for pos in ("F", "R"):
+                key = f"{code}-{pos}"
+                row = rails.get(key)
+                require(row and row["revision"] == rev and row["qty"] == "1"
+                        and row["state"] == "trial" and row["source_id"] == "UNKNOWN"
+                        and row["stock_group"] == "RAIL-LOT" and row["stock_group"] in stock,
+                        f"Check trial status of {key}")
+                require(int(row["box_example_mm"]) == width
+                        and row["thickness_mm"] == "19"
+                        and int(row["inside_example_mm"]) == width - 2 * 19
+                        and row["orientation"] == ("on edge" if code == "HOB" else "flat")
+                        and row["strip_mm"] == ("120" if key == "COR-F" else "70"),
+                        f"Check trial geometry of {key}")
+        joinery = (ROOT / "docs/joinery.md").read_text(encoding="utf-8")
+        for width in (800, 762):
+            require(f"| {width} × 600 | 748 × 579 | {width} × {748 + 19} | "
+                    f"{width - 2 * 19} | {100 + 748 + 19} |" in joinery, "Check saved sink options")
+
     manifest = table("archive/manifest.csv", "id")
     index = (ROOT / "archive/README.md").read_text(encoding="utf-8")
     require(len({r["sha256"] for r in manifest.values()}) == len(manifest), "Duplicate archive bytes")
