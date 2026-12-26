@@ -1,6 +1,6 @@
 # Walls, worktops and porcelain fronts
 
-**K03 · 25 December 2026** · [Revision trail](history.md) · [KR06 examples, pages 2 and 7](../archive/general/KR06-Kitchen-reference.pdf) All lengths are in millimetres. The wall repairs, provisional finish dimensions and confirmed purchases have different levels of certainty. None of the example sizes here authorizes a cut.
+**K04 · 26 December 2026** · [Revision trail](history.md) · [KR06 examples, pages 2 and 7](../archive/general/KR06-Kitchen-reference.pdf) All lengths are in millimetres. The wall repairs, provisional finish dimensions and confirmed purchases have different levels of certainty. None of the example sizes here authorizes a cut.
 
 ## Worktop adhesive hold
 

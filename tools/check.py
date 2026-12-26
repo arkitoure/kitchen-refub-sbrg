@@ -74,16 +74,20 @@ def check():
         require(all(cuts[k]["state"] == "cut-unmeasured" for k in ("S1", "S2")),
                 "Use a new revision to record measured sink sides")
 
-    if rev == "K03":
+    if rev in {"K03", "K04"}:
         require(stock["AKKIT-402"]["stock_state"] == "hold" and cuts["FINISH"]["state"] == "hold",
                 "Check worktop adhesive hold")
-    if rev in {"K02", "K03"}:
+    if rev in {"K02", "K03", "K04"}:
         rails = table("records/rails.csv", "id")
         require(stock["OLD-BIG"]["stock_state"] == "hold" and
                 cuts["SINK"]["state"] == cuts["END"]["state"] == "hold",
                 "Revisit the long board and deferred units in a new revision")
         require(all("600 deep" in stock[k]["last_report"] for k in ("SHORT-1", "SHORT-2")),
                 "Keep the last reported panel depths")
+        if rev == "K04":
+            require("1073-1074" in cuts["COR"]["notes"] and
+                    all("1073-1074" in rails[k]["check"] for k in ("COR-F", "COR-R")),
+                    "Retain the approximate measured bottom and separate planned sizes")
         require(len(rails) == int(cuts["RAILS"]["qty"]) == 8, "Missing a trial brace")
         for code, width in [("COR", 1111), ("SLOT", int(run["R1"]["width_mm"])),
                             ("HOB", int(run["R4"]["width_mm"])), ("FLAT", int(run["R5"]["width_mm"]))]:

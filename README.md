@@ -1,8 +1,10 @@
 # Kitchen refurbishment
 
-**K03 · 25 December 2026 · Current project record · All lengths in mm**
+**K04 · 26 December 2026 · Current project record · All lengths in mm**
 
 An L-shaped kitchen with porcelain-faced cabinetry, a timber prep counter at the window and a clear route between the sink, dishwasher and pantry. [Design intent](docs/design.md) explains what the room should feel like and why the appliances moved.
+
+> **Corner base measured at approximately 1,073–1,074 mm.** The full corner plan is confirmed. Use the existing bottom between the sides as the length template for both [corner rails](docs/rails.md). No second deduction for side thickness.
 
 > **Keep AKKIT 402 off the worktop.** Its maximum tile size is 600 × 600. The proposed strip is 600 × 2,600. No substitute, support detail or time for cutting a bonded slab is confirmed. [Adhesive hold](docs/surfaces.md#worktop-adhesive-hold)
 
@@ -17,11 +19,11 @@ An L-shaped kitchen with porcelain-faced cabinetry, a timber prep counter at the
 | Sink | Deferred until after the gathering. Both shortened panels still have their full 600 depth. [Saved dimensions for sides on the base](docs/joinery.md#sink-hold). No verified set or material allocation. |
 | Outstanding | Rail stock, pivot jig, spacer fixing, runners, supports, appliance fit, services, remaining units, slabs and fronts. No installation or commissioning reported. |
 
-![K03 right-wall elevation with current bay widths and finish transition](drawings/right-wall-K03.svg)
+![K04 right-wall elevation with current bay widths and finish transition](drawings/right-wall-K04.svg)
 
 ## First check on return
 
-1. Confirm which corner was built using the bottom between the two sides. Clamp each cabinet square and compare the actual inside spans with the [rail plan](docs/rails.md). Keep rails separate from stock reserved for cabinet panels.
+1. Keep the cut corner bottom intact. Clamp each cabinet square and compare the actual inside spans with the [rail plan](docs/rails.md). Keep rails separate from stock reserved for cabinet panels.
 2. Keep the 600 dishwasher bay clear. The 19 upright and 31 packing belong inside the separate 50. The large reclaimed bottom cannot serve the divider, the flatware side and the sink at once. Check [physical stock](records/stock.csv) first.
 3. Keep the feet at the measured 100 including the plate, adjusting only for floor variation. Verify independent support for the thin worktop across the machine, around the hob, at the exposed end and under both sides of the timber joint before loading.
 
@@ -37,6 +39,6 @@ An L-shaped kitchen with porcelain-faced cabinetry, a timber prep counter at the
 | Which earlier measurement changed? | [Decision history and supersession table](docs/history.md) · [Versioned source archive](archive/README.md) |
 | Starting another assistant session? | [Handoff rules](AGENTS.md) |
 
-**Version rule.** K03 is the project snapshot, including site updates after the PDFs. Document numbers such as RW03, KR06 and AR02 are local to their series. The [archive](archive/README.md) preserves conflicting alternatives for traceability. Its cut lists are retired. If a new site measurement conflicts with a target, record the discrepancy and resolve it before fabrication. Do not silently overwrite the original measurement.
+**Version rule.** K04 is the project snapshot, including site updates after the PDFs. Document numbers such as RW03, KR06 and AR02 are local to their series. The [archive](archive/README.md) preserves conflicting alternatives for traceability. Its cut lists are retired. If a new site measurement conflicts with a target, record the discrepancy and resolve it before fabrication. Do not silently overwrite the original measurement.
 
 Run `python3 tools/check.py` from the repository root to check recorded arithmetic, version links, archive integrity and stock references. These checks cannot confirm the actual panels, structural support, service clearances or appliance compatibility.

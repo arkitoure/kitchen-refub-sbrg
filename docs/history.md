@@ -1,4 +1,10 @@
-# Decision history and corrections · K03
+# Decision history and corrections · K04
+
+## K04 · 26 December 2026 · Corner bottom measured
+
+The owner measured the cut corner bottom at approximately **1,073–1,074 mm**. This resolves the [K03](https://github.com/arkitoure/kitchen-refub-sbrg/tree/7b2625415a3285ab5b7fe57a526e21d3aa5a59a1) uncertainty about which plan was used. [CP03](../archive/cut-studies/CP03-Base-cabinet-cuts.pdf) listed a 1,073 bottom for the 1,111 full cabinet. [RW02 p. 2](../archive/right-wall/RW02-Right-wall-cut-plan.pdf) recorded the corner as cut and repeated its rail lengths. Retire the earlier 900 hardware example and the 862 rail calculation for this build. Do not recut the bottom. Transfer the actual span to both full-length rails and check the pivot template before sizing the front.
+
+A 1,073–1,074 bottom plus two 19 sides implies 1,111–1,112 outside. It leaves 693–694 gross with an 800 sink box against the 2,605 wall before fitting allowances. The right-wall schedule is unchanged. No completed braces or final fit have been reported. The new [brace sheet](rails.md) separates front and rear fitting checks. The two bags of 402 reported on hand remain excluded from this worktop.
 
 ## K03 · 25 December 2026 · Worktop adhesive identified
 
@@ -27,7 +33,7 @@ This was the first consolidated project snapshot. It includes the owner’s upda
 | Wall length | Roughly 2,600 on each, early 2,700 illustration | 2,605 sink. 3,380 right, then separate 765 recess | Later tape measurements. 2,600 is also the nominal slab length. |
 | Feet | 110 nominal, broken stops around 110–112, 757 sides mentioned | 100 measured with plate, 767 body, 867 nominal support | Feet bottomed out for repeatability. Levelling only. 119 foot proposal rejected. |
 | Depth | 570 examples in KR02–04 and D01 | Worked 579 side, 600 base, 21 front projection | Rear well and equal face finishes change the reference plane. Actual bond and door test pending. |
-| Corner | 900 hardware example, 1,100 early zone, then 900 shifted by 211 in KR06 | Later 1,111 full box is conditional. **Actual cut unknown** | Door needs space beyond the perpendicular return. Cold-water controls and drain constrain the partition. |
+| Corner | 900 hardware example, 1,100 early zone, then 900 shifted by 211 in KR06 | K01 unresolved. See K04 for measured full-box bottom. | Door needs space beyond the perpendicular return. Cold-water controls and drain constrain the partition. |
 | Sink | 600 minimum and earlier 562 bottom | Planned 800 outside. Joint and source unresolved | Proportion and bowl room. A 762 bottom only works between two 19 sides for 800 outside. |
 | Dishwasher | Left of sink. D06 tested a 200 spacer, then RW01–02 placed machine at 711–1,311 | RW03 places opening at **811–1,411** | Avoid pantry door damage. The board slot moved to the corner side and 50 spacer to hob side. |
 | Induction | KR06 centre 1,661 | RW03 centre **1,861** | New appliance layout. Do not copy the old cutout marks. |
@@ -49,6 +55,6 @@ This was the first consolidated project snapshot. It includes the owner’s upda
 5. **Right-wall order.** The dishwasher was temporarily operating under the window. Moving its final position near the corner eliminated one frequent door collision. RW03 put the heavy board slot before it. The owner reported corner and induction main cuts, then the slot, then flatware. The owner deferred spacer fabrication and requested the cross braces as a separate list.
 6. **Sink stop.** Switching the joint salvaged shorter sides on paper but used up two potential stock pieces without a complete cabinet. The owner then reported an intact large bottom, a remaining short side and a loose base about 762 wide. No confirmed new stock since that report. A proposed 19 top frame was the last unresolved idea before this handoff.
 
-## Updating K03
+## Updating K04
 
-Record the next revision as K04, with the date, owner observation or new drawing, old value, new value, effect on neighbouring assemblies and the remaining uncertainties. Update README and affected files together. Keep the archived files intact. If a physical part differs from a drawing, record both values and resolve the fit rather than adjusting the other parts silently.
+Record the next revision as K05, with the date, owner observation or new drawing, old value, new value, effect on neighbouring assemblies and the remaining uncertainties. Update README and affected files together. Keep the archived files intact. If a physical part differs from a drawing, record both values and resolve the fit rather than adjusting the other parts silently.

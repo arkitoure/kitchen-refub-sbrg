@@ -1,6 +1,6 @@
-# Joinery and shop status · K03
+# Joinery and shop status · K04
 
-25 December 2026. **No open cut is released in this record.** The owner reported cutting the main panels for the corner, induction, board slot and flatware units. Cross braces are now the priority. See [the four pairs](rails.md). The final assembly state and individually measured cuts are unknown. See the [cut ledger](../records/cuts.csv) and [physical stock](../records/stock.csv).
+26 December 2026. **No open cut is released in this record.** The owner reported cutting the main panels for the corner, induction, board slot and flatware units. Cross braces are now the priority. See [the four pairs](rails.md). The owner measured the corner bottom at approximately 1,073–1,074. Other finished dimensions and assembly are still unconfirmed. See the [cut ledger](../records/cuts.csv) and [physical stock](../records/stock.csv).
 
 ## Sink hold
 
@@ -42,9 +42,9 @@ Raising the feet to 119 to compensate for shorter sides was explicitly rejected.
 | 150 | 112 | 150 | 112 | Slot reported cut to an A plan. Confirm the asymmetric sides. |
 | 400 | 362 | 400 | 362 | Flatware reported cut after B discussion. Last drawer deferred. |
 | 800 | 762 | 800 | 762 | Induction reported cut to an A plan. Sink deferred. |
-| 1,111 | 1,073 | 1,111 | 1,073 | Conditional full corner example. Do not recut. |
+| 1,111 | 1,073 | 1,111 | 1,073 | Full corner plan. Bottom measured about 1,073–1,074. Do not recut. |
 
-The 900 hardware example would give 862 inside but cannot establish the corner footprint. See [the services and opening conflict](layout.md). A 1,200 panel crosscut at 767 with a 4 kerf would yield a 429 long remnant. It stays 600 deep only if cut before ripping. The 4 kerf was an example. Check the physical remnants before counting them.
+Match both unobstructed corner rails to the existing bottom. The hardware example is retired. See [the services and opening conflict](layout.md). A 1,200 panel crosscut at 767 with a 4 kerf would yield a 429 long remnant. It stays 600 deep only if cut before ripping. The 4 kerf was an example. Check the physical remnants before counting them.
 
 ## Right-wall changes after the drawings
 

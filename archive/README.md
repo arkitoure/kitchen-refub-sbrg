@@ -1,6 +1,6 @@
 # Version index · archived sources
 
-**Historical drawings only. Start with [K03](../README.md) for active decisions.** Preserve filenames with their ID when printing or sharing. The old PDFs contain imperative language from earlier planning. A cut instruction inside an archived PDF is never a release to cut today.
+**Historical drawings only. Start with [K04](../README.md) for active decisions.** Preserve filenames with their ID when printing or sharing. The old PDFs contain imperative language from earlier planning. A cut instruction inside an archived PDF is never a release to cut today.
 
 Each ID belongs to one family. Numbers order revisions within that family. The date describes the project record. Where the source had no printed revision, the index assigns a sequence. [Manifest](manifest.csv) maps IDs to original filenames, byte counts and SHA-256 digests. Repeated copies with identical document contents were consolidated. These are project-produced materials, not a republication of appliance manuals.
 

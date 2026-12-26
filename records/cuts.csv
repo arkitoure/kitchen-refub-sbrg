@@ -1,14 +1,14 @@
 revision,id,part,qty,design_only_mm,state,source_id,verified_finished_mm,notes
-K03,COR,Corner main panels,3,2 sides 767 x 579 and bottom 1073 x 600 IF full 1111 A,reported-cut,UNKNOWN,,Confirm actual footprint and bottom. 900 box variant differs. Rails deferred.
-K03,HOB,Induction main panels,3,2 sides 767 x 579 and bottom 762 x 600 for A,reported-cut,UNKNOWN,,Reported done. Two new panels and one reclaimed base discussed. No confirmed material mapping.
-K03,SLOT,Board slot main panels,3,Left 767 x 500 and right 767 x 579 and bottom 112 x 600 for A,reported-cut,UNKNOWN,,Revised after RW03. Check actual depths and remaining offcuts.
-K03,FLAT,Flatware main panels,3,400 outside target. One shallow side. Actual depth unknown.,reported-cut,UNKNOWN,,Check actual clear width and Blum fixing pattern. Replacement unconfirmed.
-K03,S1,Sink attempt former bottom,1,748 x 579 target only,cut-unmeasured,SHORT-1,,600 depth confirmed. No depth rip. Verify height and thickness.
-K03,S2,Sink attempt former side,1,748 x 579 target only,cut-unmeasured,SHORT-2,,600 depth confirmed. No depth rip. Verify height and thickness.
-K03,SINK,Sink complete set,1,800 outside target,hold,UNKNOWN,,Deferred. Prefer B. 800 bottom with sides on top. Alternative 762 outside only. No stock assigned.
-K03,SPACER,Dishwasher divider and packing,1,50 total with 19 panel and 31 packing,hold,UNKNOWN,,Active. Protect OLD-BIG until checked. 19 upright and 31 balance within 50. No cut confirmed.
-K03,END,Drawer cabinet beyond cooler,1,400 outside target,hold,UNKNOWN,,Deferred under timber beyond cooler.
-K03,RAILS,Corner slot hob and flatware cross braces,8,See records/rails.csv,pending,UNKNOWN,,Eight trial blanks only. RAIL-LOT sizes unverified. No cuts confirmed.
-K03,STORAGE,Sink wall balance,unknown,694 gross only in one scenario,pending,UNKNOWN,,Unassigned until corner and sink verified.
-K03,FRIDGE,Fridge base and tall housing,1,710 between 19 sides; 748 outside target,pending,UNKNOWN,,Separate from 3380. No confirmed base or installation.
-K03,FINISH,Upper boxes and moving fronts and worktop,unknown,No final cut sizes,hold,UNKNOWN,,AKKIT 402 excluded for worktop. Support and fabrication sequence unresolved.
+K04,COR,Corner main panels,3,2 sides 767 x 579 and bottom 1073 x 600 full 1111 A,reported-cut,UNKNOWN,,Owner measured bottom width approximately 1073-1074 mm on 26 Dec. Match both full rails to it. Depth and assembly remain unconfirmed.
+K04,HOB,Induction main panels,3,2 sides 767 x 579 and bottom 762 x 600 for A,reported-cut,UNKNOWN,,Reported done. Two new panels and one reclaimed base discussed. No confirmed material mapping.
+K04,SLOT,Board slot main panels,3,Left 767 x 500 and right 767 x 579 and bottom 112 x 600 for A,reported-cut,UNKNOWN,,Revised after RW03. Check actual depths and remaining offcuts.
+K04,FLAT,Flatware main panels,3,400 outside target. One shallow side. Actual depth unknown.,reported-cut,UNKNOWN,,Check actual clear width and Blum fixing pattern. Replacement unconfirmed.
+K04,S1,Sink attempt former bottom,1,748 x 579 target only,cut-unmeasured,SHORT-1,,600 depth confirmed. No depth rip. Verify height and thickness.
+K04,S2,Sink attempt former side,1,748 x 579 target only,cut-unmeasured,SHORT-2,,600 depth confirmed. No depth rip. Verify height and thickness.
+K04,SINK,Sink complete set,1,800 outside target,hold,UNKNOWN,,Deferred. Prefer B. 800 bottom with sides on top. Alternative 762 outside only. No stock assigned.
+K04,SPACER,Dishwasher divider and packing,1,50 total with 19 panel and 31 packing,hold,UNKNOWN,,Active. Protect OLD-BIG until checked. 19 upright and 31 balance within 50. No cut confirmed.
+K04,END,Drawer cabinet beyond cooler,1,400 outside target,hold,UNKNOWN,,Deferred under timber beyond cooler.
+K04,RAILS,Corner slot hob and flatware cross braces,8,See records/rails.csv,pending,UNKNOWN,,Eight trial blanks only. RAIL-LOT sizes unverified. No cuts confirmed.
+K04,STORAGE,Sink wall balance,unknown,693-694 gross if sink is 800 and corner 1111-1112,pending,UNKNOWN,,Unassigned until corner and sink verified.
+K04,FRIDGE,Fridge base and tall housing,1,710 between 19 sides; 748 outside target,pending,UNKNOWN,,Separate from 3380. No confirmed base or installation.
+K04,FINISH,Upper boxes and moving fronts and worktop,unknown,No final cut sizes,hold,UNKNOWN,,AKKIT 402 excluded for worktop. Support and fabrication sequence unresolved.

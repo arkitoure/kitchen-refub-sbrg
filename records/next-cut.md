@@ -1,4 +1,4 @@
-# Before the next cut · K03
+# Before the next cut · K04
 
 **Blank worksheet.** Copy this section for a new proposal. Keep earlier records. A blank is unknown. Use mm for all lengths. A stock group, an old shopping count and an estimated remnant cannot identify a physical board.
 
