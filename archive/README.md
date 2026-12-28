@@ -1,6 +1,8 @@
 # Version index · archived sources
 
-**Historical drawings only. Start with [K04](../README.md) for active decisions.** Preserve filenames with their ID when printing or sharing. The old PDFs contain imperative language from earlier planning. A cut instruction inside an archived PDF is never a release to cut today.
+**Historical drawings only. Start with [K05](../README.md) for active decisions.** Preserve filenames with their ID when printing or sharing. The old PDFs contain imperative language from earlier planning. A cut instruction inside an archived PDF is never a release to cut today.
+
+For the original files see the [K04 snapshot](https://github.com/arkitoure/kitchen-refub-sbrg/tree/5853cbd04ab6ded936abf659f3fa456c6f129ead/archive). K05 removes obsolete scheduling copy from KR05, KR06 and RW02. Historical dimensions remain as issued. The manifest identifies the copies in this folder. [Current print sheets](../print/README.md) replace the historical plans for site reference.
 
 Each ID belongs to one family. Numbers order revisions within that family. The date describes the project record. Where the source had no printed revision, the index assigns a sequence. [Manifest](manifest.csv) maps IDs to original filenames, byte counts and SHA-256 digests. Repeated copies with identical document contents were consolidated. These are project-produced materials, not a republication of appliance manuals.
 

@@ -1,6 +1,6 @@
-# Design intent · K04
+# Design intent · K05
 
-**26 December 2026 · Owner’s brief, translated into design decisions.** This describes the desired result. The [layout](layout.md), [joinery status](joinery.md) and [appliance limits](appliances.md) govern what can actually fit.
+**28 December 2026 · Owner’s brief, translated into design decisions.** This describes the desired result. The [layout](layout.md), [joinery status](joinery.md) and [appliance limits](appliances.md) govern what can actually fit.
 
 ## The view on entering
 
@@ -30,6 +30,6 @@ The 150 upright slot gives the heavy chopping board a home off the counter and p
 
 ## How to make decisions during the build
 
-The owner values precise marks, clean finished edges, minimal dust and avoiding unnecessary cuts. Dry-fit critical interfaces before sacrificing a finished panel. Salvage sound 19 mm stock and protect reserved pieces. The cabinet runs are a priority over decorative doors. The holiday deadline and closed stores explain the order of work and the attention to reuse. They do not establish readiness to load a worktop or use an appliance.
+The owner values precise marks, clean finished edges, minimal dust and avoiding unnecessary cuts. Dry-fit critical interfaces before sacrificing a finished panel. Salvage sound 19 mm stock and protect reserved pieces. The cabinet runs are a priority over decorative doors. Keep the 100 plinth and the same front line through both runs. Inspect the bottom corners with the door closed and open before repeating that detail.
 
-Shopping context is Austria, Graz/Seiersberg. Prefer in-store stock from Hornbach, with Bauhaus for the longer matching white furniture boards used for tall housings. Avoid planning around deliveries. Transport length may limit intact 2,600 boards. No current stock or opening hours are recorded.
+Shopping context is Austria, Graz/Seiersberg. Prefer in-store stock from Hornbach, with Bauhaus for the longer matching white furniture boards used for tall housings. The owner obtained two long 50 mm SwissporBOARD panels. Check the [board plan](../records/boards.md) for cabinet stock and the required finished edges.

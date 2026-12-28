@@ -1,10 +1,10 @@
 revision,id,element,start_mm,end_mm,width_mm,kind,field_status
-K04,R0,Corner return,0,661,661,allowance,611 assumed nose plus 50 clearance
-K04,R1,Board slot,661,811,150,external,main parts reported cut
-K04,R2,Dishwasher,811,1411,600,clear,final placement pending
-K04,R3,Divider,1411,1461,50,allowance,19 plus 31 unresolved
-K04,R4,Induction,1461,2261,800,external,main parts reported cut
-K04,R5,Flatware,2261,2661,400,external,main panels reported cut including one shallower side. Verify actual span and Blum fixings
-K04,R6,Wine cooler,2661,2961,300,clear,final placement pending
-K04,R7,Drawer cabinet,2961,3361,400,external,deferred under timber
-K04,R8,End fit,3361,3380,19,allowance,scribe to site
+K05,R0,Corner return,0,661,661,allowance,611 assumed nose plus 50 clearance
+K05,R1,Board slot,661,811,150,external,main parts reported cut
+K05,R2,Dishwasher,811,1411,600,clear,final placement pending
+K05,R3,Divider,1411,1461,50,allowance,19 plus 31 unresolved
+K05,R4,Induction,1461,2261,800,external,main parts reported cut
+K05,R5,Flatware,2261,2661,400,external,main panels reported cut including one shallower side. Verify actual span and Blum fixings
+K05,R6,Wine cooler,2661,2961,300,clear,final placement pending
+K05,R7,Drawer cabinet,2961,3361,400,external,unbuilt under timber. Method B proposed
+K05,R8,End fit,3361,3380,19,allowance,scribe to site

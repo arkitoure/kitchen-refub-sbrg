@@ -1,0 +1,8 @@
+revision,layer,thickness_mm,cumulative_mm,basis
+K05,Floor,0,0,Common finished reference to check
+K05,Feet,100,100,Includes mounting plates
+K05,Body,767,867,Includes 19 bottom
+K05,Extra,0,867,No support or board bedding height assumed
+K05,SwissporBOARD,50,917,Two long panels purchased
+K05,Adhesive,4,921,Assumed compressed thickness. Range 3 to 5
+K05,Porcelain,7,928,Nominal. Measure actual slab

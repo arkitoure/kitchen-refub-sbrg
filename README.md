@@ -1,44 +1,45 @@
 # Kitchen refurbishment
 
-**K04 · 26 December 2026 · Current project record · All lengths in mm**
+**K05 · 28 December 2026 · Current project record · All lengths in mm**
 
-An L-shaped kitchen with porcelain-faced cabinetry, a timber prep counter at the window and a clear route between the sink, dishwasher and pantry. [Design intent](docs/design.md) explains what the room should feel like and why the appliances moved.
+[Panel schedule](records/panels.md) · [Regalboden shopping list](records/boards.md) · [Separate cross braces](docs/rails.md) · [Print sheets](print/README.md)
 
-> **Corner base measured at approximately 1,073–1,074 mm.** The full corner plan is confirmed. Use the existing bottom between the sides as the length template for both [corner rails](docs/rails.md). No second deduction for side thickness.
+An L-shaped kitchen with porcelain-faced cabinetry, a flush timber prep surface at the window and a clear route between the sink, dishwasher and pantry. The [design brief](docs/design.md) records the intended sight lines and the reasons for the layout.
 
-> **Keep AKKIT 402 off the worktop.** Its maximum tile size is 600 × 600. The proposed strip is 600 × 2,600. No substitute, support detail or time for cutting a bonded slab is confirmed. [Adhesive hold](docs/surfaces.md#worktop-adhesive-hold)
+## Current site record
 
-> **Prioritise the [eight trial top rails](docs/rails.md) and the 50 mm divider.** The owner deferred the sink and the last drawer cabinet beyond the wine cooler. No new cuts were reported. Preserve the intact long panel until the dishwasher divider has a confirmed source.
+**Keep the cabinet heights.** The owner returned the thinner board and obtained **two long 50 mm SwissporBOARD panels**. Confirm the nominal 2,600 × 600 format on site. Feet 100 including plates + complete body 767 = **867**. Adding 50 backing, an estimated 4 compressed adhesive and 7 porcelain gives **928**. The backing alone reaches 917. No extra underlay or bridge thickness is included.
 
-## Where work stopped
+| Window | Existing sill | Sill to moving lip | Derived lip | Gap at 928 | Gap at 927–929 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Induction | 850 | 85 | 935 | 7 | 6–8 |
+| Sink | 860 | 85 | 945 | 17 | 16–18 |
 
-| Area | Latest report |
+Both sills and rises are owner measurements. The gaps assume a common floor reference. Check the lowest point of each moving window against the dry stack over the entire swing. The 600 dishwasher bay has only 2 above its 865 minimum. A level surface can be too high. [Full calculation and physical check](docs/surfaces.md#worktop-lengths-and-windows)
+
+![Right wall with appliance bays, height and timber joint](drawings/right-wall-K05.svg)
+
+## Next workshop session
+
+| Area | Work reported | Next check |
+| --- | --- | --- |
+| LeMans | Box assembled, rear aligned. Bottom about 1,073–1,074 wide. **70 front rail fixed** | Check upper pivot and front corners before closing the top. The 120 piece is intended at the rear. |
+| R1 slot, R4 induction, R5 flatware | Main panels cut. Hob rail work started. R5 has a shallow side. | Measure actual spans, runners, grooves and hob clearance. Preserve banded fronts. |
+| Sink and R7 | Unbuilt. Two shortened sink candidates remain 600 deep. | Test method B with 748 sides standing on full-width 800 and 400 bottoms. Keep existing method A boxes intact. |
+| R3 and new stock | 50 divider allowance includes 19 upright and 31 packing. | Check OLD-BIG, SHORT-1 and SHORT-2. Plan **3–6** full-depth boards for these three jobs, plus one only if R5 needs a new side. |
+| Worktop | No slab bonding reported. | AKKIT 402 excluded for the strip. Confirm support across appliance openings, seams and cutouts, heat limits, adhesive and fabrication sequence. |
+
+The shop count assumes no other loose stock. Upper panels, braces, packing, finishing work, the undecided sink-wall storage and tall housings remain separate. The [board layout](records/boards.md) preserves the full depth for the R7 bottom.
+
+## Project index
+
+| Question | Record |
 | --- | --- |
-| Corner, induction, cutting-board slot and flatware | Main panels reported cut. One flatware side is shallower. Confirm the clear width at each rail and check the actual Blum runner before changing that side. [Rail schedule](records/rails.csv) |
-| Right wall | Slot 150, dishwasher 600 clear, divider 50, hob 800 and flatware 400. R7 under timber remains in the final layout. [Right wall](docs/layout.md) |
-| Sink | Deferred until after the gathering. Both shortened panels still have their full 600 depth. [Saved dimensions for sides on the base](docs/joinery.md#sink-hold). No verified set or material allocation. |
-| Outstanding | Rail stock, pivot jig, spacer fixing, runners, supports, appliance fit, services, remaining units, slabs and fronts. No installation or commissioning reported. |
+| Which components are already cut? | [Panel sets](records/panels.md) · [Cut status](records/cuts.csv) · [Physical stock](records/stock.csv) |
+| What should I measure before cutting? | [Joint types and front corners](docs/joinery.md) · [Worksheet](records/next-cut.md) · [Yield calculations](records/nesting.csv) |
+| Where does each bay start? | [Survey and services](docs/layout.md) · [Coordinates](records/right-wall.csv) |
+| What is the height at each surface? | [Stack](records/heights.csv) · [Sash calculations](records/windows.csv) · [Worktop and wall prep](docs/surfaces.md) |
+| What needs a template? | [Appliances, fittings and references](docs/appliances.md) · [Rail positions](records/rails.csv) |
+| What changed? | [History](docs/history.md) · [Retired source drawings](archive/README.md) · [Handoff rules](AGENTS.md) |
 
-![K04 right-wall elevation with current bay widths and finish transition](drawings/right-wall-K04.svg)
-
-## First check on return
-
-1. Keep the cut corner bottom intact. Clamp each cabinet square and compare the actual inside spans with the [rail plan](docs/rails.md). Keep rails separate from stock reserved for cabinet panels.
-2. Keep the 600 dishwasher bay clear. The 19 upright and 31 packing belong inside the separate 50. The large reclaimed bottom cannot serve the divider, the flatware side and the sink at once. Check [physical stock](records/stock.csv) first.
-3. Keep the feet at the measured 100 including the plate, adjusting only for floor variation. Verify independent support for the thin worktop across the machine, around the hob, at the exposed end and under both sides of the timber joint before loading.
-
-## How to read this repository
-
-| Question | Current source |
-| --- | --- |
-| How should it look and work? | [Design brief](docs/design.md) |
-| What was measured and where is zero? | [Room, layout, windows, plumbing and upper cabinets](docs/layout.md) · [Right-wall coordinates](records/right-wall.csv) |
-| What was cut and what remains? | [Joinery, spacer, rails and lighting](docs/joinery.md) · [Stock](records/stock.csv) · [Cut status](records/cuts.csv) · [Next-cut worksheet](records/next-cut.md) |
-| Which equipment and clearances? | [Appliances, fittings and manufacturer links](docs/appliances.md) |
-| What happened to the walls, slab and fronts? | [Surface preparation and worked sections](docs/surfaces.md) |
-| Which earlier measurement changed? | [Decision history and supersession table](docs/history.md) · [Versioned source archive](archive/README.md) |
-| Starting another assistant session? | [Handoff rules](AGENTS.md) |
-
-**Version rule.** K04 is the project snapshot, including site updates after the PDFs. Document numbers such as RW03, KR06 and AR02 are local to their series. The [archive](archive/README.md) preserves conflicting alternatives for traceability. Its cut lists are retired. If a new site measurement conflicts with a target, record the discrepancy and resolve it before fabrication. Do not silently overwrite the original measurement.
-
-Run `python3 tools/check.py` from the repository root to check recorded arithmetic, version links, archive integrity and stock references. These checks cannot confirm the actual panels, structural support, service clearances or appliance compatibility.
+Use K05 for the current plan. Historical documents retain the dimensions of their own revision. Verify actual stock and interfaces against the [worksheet](records/next-cut.md). Run `python3 tools/check.py` from the repository root to verify arithmetic, coverage, links, stock and archive integrity. These checks cannot establish field fit, structural capacity or fabrication readiness.

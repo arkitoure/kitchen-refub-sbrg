@@ -1,6 +1,6 @@
-# Layout and site survey · K04
+# Layout and site survey · K05
 
-26 December 2026. All dimensions in mm. Values labelled **site** were reported from the room. **Plan** means an allocation. **Example** means the result changes when its inputs change. The different wall lengths for patching, base units and hanging units describe different limits.
+28 December 2026. All dimensions in mm. Values labelled **site** were reported from the room. **Plan** means an allocation. **Example** means the result changes when its inputs change. The different wall lengths for patching, base units and hanging units describe different limits.
 
 ## Two origins at one inside corner
 
@@ -10,15 +10,20 @@ Face the sink wall. Measure **left** from the prepared right wall along the plum
 | --- | ---: | ---: |
 | Usable base run | 2,605 | 3,380 to end of window sill |
 | Inside corner to nearer window reveal at upper level | 1,460 | 2,400 |
-| Raw sill above local floor | 860 | 850 |
-| Reported clearance to start of moving window | ~80 | ~80 |
+| Existing stone sill above local floor | 860 | 850 |
+| Owner measurement from sill to underside of sash | 85 | 85 |
+| Derived lip above local floor | 945 | 935 |
+| Nominal clearance at 928, common floor reference | 17 | 7 |
+| Calculated range at 927–929 | 16–18 | 6–8 |
 | Backsplash repair areas, pair measured separately | 2,410 × 1,000 and 1,750 × 1,000 | Confirm wall assignment before ordering |
+
+[Check both swings](surfaces.md#worktop-lengths-and-windows) from a common level line. The 10 difference in sill heights persists at the moving lips. A sill infill changes the reveal below the sash only.
 
 The fridge recess beyond the 3,380 mark is **765** wide at one reading. Check for taper. The 980 between the 2,400 and 3,380 marks is the nominal window zone on the right, not a separately measured glazing width. The entry-side oven tower is outside these runs.
 
 ## Right wall · current layout, based on RW03
 
-[Coordinate ledger](../records/right-wall.csv) · [Front elevation](../drawings/right-wall-K04.svg) · [Historical drawing RW03](../archive/right-wall/RW03-Right-wall-cabinet-plan.pdf)
+[Coordinate ledger](../records/right-wall.csv) · [Front elevation](../drawings/right-wall-K05.svg) · [Historical drawing RW03](../archive/right-wall/RW03-Right-wall-cabinet-plan.pdf)
 
 | ID | Element | Start | End | Width | Meaning |
 | --- | --- | ---: | ---: | ---: | --- |
@@ -29,7 +34,7 @@ The fridge recess beyond the 3,380 mark is **765** wide at one reading. Check fo
 | R4 | Induction cabinet | 1,461 | 2,261 | 800 | Outside. Centre 1,861. Clear between sides 762 |
 | R5 | Flatware | 2,261 | 2,661 | 400 | Outside target. One side shallow. Window begins 139 into the planned unit |
 | R6 | Wine cooler | 2,661 | 2,961 | 300 | Clear to floor and ventilated |
-| R7 | Drawers near window end | 2,961 | 3,361 | 400 | Deferred under timber. Keeps cooler away from fridge |
+| R7 | Drawers near window end | 2,961 | 3,361 | 400 | Proposed full bottom under timber. Keeps cooler away from fridge |
 | R8 | End allowance | 3,361 | 3,380 | 19 | Fit to site. Do not presume it is a spare panel |
 | | **Total** | **0** | **3,380** | **3,380** | Fridge beyond |
 
@@ -54,11 +59,11 @@ At these marks the 1,460 reveal falls 349 into the sink cabinet. The actual bowl
 ### LeMans geometry and the plumbing conflict
 
 - The supplied SOTECH / Kesseböhmer sketch shows a **900** dimension across the outside outline. The illustrated 450 door version has a 411–418 clear opening, at least 500 clear depth, 650–800 internal mounting height and an 85° swing. A nominal 900 box with two 19 sides is 862 inside. Its door width and usable opening are different quantities.
-- The older KR06 plan offset that 900 box from the wall by 211, placing it at 211–1,111. The owner wanted the cabinet against the wall. Later drawings considered filling the whole 1,111 footprint, giving 1,073 inside. The K04 measured bottom matches the full box. The offset design is retired.
+- The older KR06 plan offset that 900 box from the wall by 211, placing it at 211–1,111. The owner wanted the cabinet against the wall. Later drawings considered filling the whole 1,111 footprint, giving 1,073 inside. The measured bottom matches the full box. The offset design is retired.
 - In the worked plan the perpendicular return consumes 661, leaving 450 of frontage to 1,111. A box only 900 wide flush to the wall would leave just 239 beyond the same return. Never substitute 900 for 1,111 without resolving the return, opening and support. Do not infer the base cut from this example.
 - **Site** — from the inside corner the cold shutoff starts around 1,000, is about 70 wide, ends around 1,070 and projects about 50. Leave finger and service room. The higher cold outlet for sink and dishwasher follows, then the drain and trap. The hot side was estimated about 200 farther over, not located precisely. The reported roughly 40 intervening space would leave only 2 after two 19 panels, before any clearance.
 - At a 1,111 joint the two side panels would occupy 1,092–1,130. At 900 they would occupy 881–919. Neither check establishes service access. The owner considered local rear notches in the corner left and/or sink right panel for the valve or supply. Avoid obstructing the drain and trap. No notch sizes or plumbing relocation are approved.
-- The pivot requires solid support at the top. The rail plan is in [joinery](joinery.md). Verify the marked hinge post, pivot template, actual front thickness, 85° door travel, tray clearance and access to both valves together. No full cabinet top or attachment to foam has been signed off.
+- The pivot requires solid support at the top. The [fixed 70 front rail](rails.md) requires a jig check. Verify the marked hinge post, pivot template, actual front thickness, 85° door travel, tray clearance and access to both valves together. No full cabinet top or attachment to foam has been signed off.
 
 ## Upper cabinetry · study only
 

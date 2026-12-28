@@ -1,0 +1,9 @@
+revision,slot,module,condition,blank_length_mm,blank_depth_mm,thickness_mm,kerf_mm,first_length_mm,first_depth_mm,second_length_mm,remainder_length_mm,rear_strip_width_mm
+K05,P1,Sink,B bottom,1200,600,19,2.6,800,600,0,397.4,0
+K05,P2,R7,B side then full depth bottom,1200,600,19,2.6,748,579,400,46.8,18.4
+K05,P3,R7,B side,1200,600,19,2.6,748,579,0,449.4,18.4
+K05,P4,Sink,Only if SHORT-1 fails,1200,600,19,2.6,748,579,0,449.4,18.4
+K05,P5,Sink,Only if SHORT-2 fails,1200,600,19,2.6,748,579,0,449.4,18.4
+K05,P6,R3,Only if OLD-BIG fails and upright geometry holds,1200,600,19,2.6,867,579,0,330.4,18.4
+K05,P7A,R5,Replacement if existing joint A and full side needed,1200,600,19,2.6,767,579,0,430.4,18.4
+K05,P7B,R5,Alternative to P7A if existing joint B,1200,600,19,2.6,748,579,0,449.4,18.4

@@ -1,9 +1,9 @@
 revision,id,location,box_example_mm,inside_example_mm,strip_mm,thickness_mm,orientation,qty,stock_group,source_id,state,check
-K04,COR-F,LeMans front,1111,1073,120,19,flat,1,RAIL-LOT,UNKNOWN,trial,Match bottom measured about 1073-1074 mm. Check upper pivot jig and front post.
-K04,COR-R,LeMans rear,1111,1073,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Match bottom measured about 1073-1074 mm. Check valve access and squareness.
-K04,SLOT-F,R1 front,150,112,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Check actual inside span and removable front.
-K04,SLOT-R,R1 rear,150,112,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Stay within both side depths. Check backing.
-K04,HOB-F,R4 front,800,762,70,19,on edge,1,RAIL-LOT,UNKNOWN,trial,70 down. Check housing and clips against template.
-K04,HOB-R,R4 rear,800,762,70,19,on edge,1,RAIL-LOT,UNKNOWN,trial,70 down. Leave loose pending duct and ventilation check.
-K04,FLAT-F,R5 front,400,362,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Confirm actual clear width and top drawer travel.
-K04,FLAT-R,R5 rear,400,362,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Check shallow side and Blum fixings. Allow for back groove.
+K05,COR-F,LeMans front,1111,1073,70,19,flat,1,RAIL-LOT,UNKNOWN,fixed,"Screwed and brad-nailed. Bottom about 1073-1074. Verify pivot jig, solid fixings and flat orientation in place."
+K05,COR-R,LeMans rear,1111,1073,120,19,flat,1,RAIL-LOT,UNKNOWN,planned-rear,Piece reported. Installation unconfirmed. Compare clear span to bottom about 1073-1074. Check valves and grooves.
+K05,SLOT-F,R1 front,150,112,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Check actual inside span and removable front.
+K05,SLOT-R,R1 rear,150,112,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Stay within both side depths. Check backing.
+K05,HOB-F,R4 front,800,762,70,19,on edge,1,RAIL-LOT,UNKNOWN,check-blank,70 down. Check housing and clips against template.
+K05,HOB-R,R4 rear,800,762,70,19,on edge,1,RAIL-LOT,UNKNOWN,check-blank,70 down. Leave loose pending duct and ventilation check.
+K05,FLAT-F,R5 front,400,362,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Confirm actual clear width and top drawer travel.
+K05,FLAT-R,R5 rear,400,362,70,19,flat,1,RAIL-LOT,UNKNOWN,trial,Check shallow side and Blum fixings. Allow for back groove.
